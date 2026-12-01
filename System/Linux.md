@@ -164,6 +164,8 @@ sudo apt clean
     * [https://github.com/ryan4yin/nixos-and-flakes-book](https://github.com/ryan4yin/nixos-and-flakes-book)
 * [https://github.com/rpm-software-management/rpm](https://github.com/rpm-software-management/rpm)
 * [https://github.com/joyent/pkgsrc](https://github.com/joyent/pkgsrc)
+* [https://github.com/knadh/pkg.bot](https://github.com/knadh/pkg.bot)
+* [https://github.com/rhnvrm/linkpage](https://github.com/rhnvrm/linkpage)
 * [https://github.com/mexirica/aptui](https://github.com/mexirica/aptui)
 * [https://github.com/TritonDataCenter/pkgsrc](https://github.com/TritonDataCenter/pkgsrc)
     * [https://github.com/NetBSDfr](https://github.com/NetBSDfr)
@@ -728,7 +730,6 @@ setsid python3 ./index.py >/dev/null 2>&1 &
 ## 传输文件
 
 
-* [https://github.com/9001/copyparty](https://github.com/9001/copyparty)
 * webrtc [https://github.com/tl-open-source/tl-rtc-file](https://github.com/tl-open-source/tl-rtc-file)
 * 文件监控 [https://github.com/topics/inotify](https://github.com/topics/inotify)
 * [https://github.com/inotify-tools/inotify-tools](https://github.com/inotify-tools/inotify-tools)

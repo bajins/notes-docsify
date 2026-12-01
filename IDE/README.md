@@ -366,6 +366,12 @@
 
 
 + [https://github.com/vicanso/cyberapi](https://github.com/vicanso/cyberapi)
++ [https://github.com/finch-xu/GetCat](https://github.com/finch-xu/GetCat)
++ [https://github.com/847850277/postman-gpui](https://github.com/847850277/postman-gpui)
++ [https://github.com/Muhammad-Owais-Warsi/arc](https://github.com/Muhammad-Owais-Warsi/arc)
++ [https://github.com/zkillua00/resolved](https://github.com/zkillua00/resolved)
++ [https://github.com/gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle)
++ [https://github.com/crizant/probe](https://github.com/crizant/probe)
 + [https://github.com/lakernote/EasyPostman](https://github.com/lakernote/EasyPostman)
 + [https://github.com/mountain-loop/yaak](https://github.com/mountain-loop/yaak)
 + [https://github.com/hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
@@ -525,7 +531,16 @@
 + [https://github.com/mgramin/awesome-db-tools](https://github.com/mgramin/awesome-db-tools)
 
 
+* [https://github.com/ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve)
 * [https://github.com/sao-coding/locus](https://github.com/sao-coding/locus)
+* [https://github.com/fluxdb-alt/fluxDB](https://github.com/fluxdb-alt/fluxDB)
+* [https://github.com/JosueRhea/dbui](https://github.com/JosueRhea/dbui)
+* [https://github.com/0xErwin1/dbflux](https://github.com/0xErwin1/dbflux)
+* [https://github.com/pavi2410/based](https://github.com/pavi2410/based)
+* [https://github.com/Bare7a/BarSQL](https://github.com/Bare7a/BarSQL)
+* [https://github.com/tablex-org/tablex](https://github.com/tablex-org/tablex)
+* [https://github.com/sql-ly/sqlly](https://github.com/sql-ly/sqlly)
+* [https://github.com/dbcat-app/dbcat](https://github.com/dbcat-app/dbcat)
 * [https://github.com/slashbaseide/slashbase](https://github.com/slashbaseide/slashbase)
 * [https://github.com/dbeaver/dbeaver](https://github.com/dbeaver/dbeaver)
     * [https://dbeaver.io](https://dbeaver.io)

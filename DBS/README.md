@@ -260,7 +260,6 @@
 * [https://github.com/pingcap/tidb](https://github.com/pingcap/tidb)
 * [https://github.com/pingcap/tikv](https://github.com/pingcap/tikv)
 * [https://github.com/tikv/tikv](https://github.com/tikv/tikv)
-* [https://github.com/yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
 * [https://github.com/cockroachdb](https://github.com/cockroachdb)
   * [https://github.com/auxten/postgresql-parser](https://github.com/auxten/postgresql-parser)
 * [https://github.com/dolthub/dolt](https://github.com/dolthub/dolt)
@@ -276,6 +275,8 @@
 * [https://github.com/rethinkdb](https://github.com/rethinkdb)
 * [https://github.com/apache/couchdb](https://github.com/apache/couchdb)
 * [https://github.com/arangodb/arangodb](https://github.com/arangodb/arangodb)
+* [https://github.com/iamd3vil/blobasaur](https://github.com/iamd3vil/blobasaur)
+  * [SQLite 上的分布式高性能 Blob 存储](https://zerodha.tech/blog/high-performance-distributed-blob-storage)
 * [https://github.com/realm/realm-core](https://github.com/realm/realm-core) (嵌入式/独立部署)
 * [https://github.com/nitrite/nitrite-java](https://github.com/nitrite/nitrite-java) (嵌入式 - Java)
 
@@ -442,6 +443,7 @@
   * [https://github.com/databricks/koalas](https://github.com/databricks/koalas)
 * [https://github.com/facebookincubator/velox](https://github.com/facebookincubator/velox)
 * [https://github.com/tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle)
+* YugabyteDB [https://github.com/yugabyte/yugabyte-db](https://github.com/yugabyte/yugabyte-db)
 
 
 

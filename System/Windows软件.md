@@ -465,6 +465,8 @@
 * [https://www.5kplayer.com/5kplayer-download-windows.htm](https://www.5kplayer.com/5kplayer-download-windows.htm)
 * [https://www.kmplayer.com](https://www.kmplayer.com)
 * [https://www.un4seen.com](https://www.un4seen.com)
+* [https://github.com/sonorahq/sonora](https://github.com/sonorahq/sonora)
+    * [https://github.com/sonorahq/gpui](https://github.com/sonorahq/gpui)
 * 3D电影 [https://github.com/marlam/bino](https://github.com/marlam/bino)
     * [https://github.com/ThreeDeeJay/bino](https://github.com/ThreeDeeJay/bino)
 * [https://www.3dtv.at/Downloads](https://www.3dtv.at/Downloads)
@@ -921,6 +923,7 @@
 * [https://github.com/YesandYeah/Office-C2R-Install](https://github.com/YesandYeah/Office-C2R-Install)
 * [Office 2013-2024 C2R Install](https://msfree.su/index.php?threads/498)
 * [https://github.com/farag2/Office](https://github.com/farag2/Office)
+* [https://github.com/ELY-Open-Source](https://github.com/ELY-Open-Source)
 
 
 + Office 卸载支持工具 [https://outlookdiagnostics.azureedge.net/sarasetup/SetupProd_OffScrub.exe](https://outlookdiagnostics.azureedge.net/sarasetup/SetupProd_OffScrub.exe)
