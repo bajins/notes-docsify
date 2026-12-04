@@ -37,6 +37,7 @@
 * [https://github.com/su18](https://github.com/su18)
 * [https://github.com/phith0n](https://github.com/phith0n)
 * [https://github.com/vulhub](https://github.com/vulhub)
+* Java技术全栈实践 [https://github.com/guangxush/wheel](https://github.com/guangxush/wheel)
 * [开源教程、开发者工具、编程网站和技术资源](https://www.zhihu.com/people/46-36-54-51-89/posts)
 
 

@@ -189,6 +189,8 @@
 
 
 * [https://github.com/TestFX/TestFX](https://github.com/TestFX/TestFX) `[JavaFX 测试框架]`
+    * [https://gitlab.com/fx-labs/TestFX](https://gitlab.com/fx-labs/TestFX)
+    * [https://github.com/gluonhq/TestFX](https://github.com/gluonhq/TestFX)
 * [https://github.com/renatoathaydes/Automaton](https://github.com/renatoathaydes/Automaton)
 * [https://github.com/openjdk/jemmy-v2](https://github.com/openjdk/jemmy-v2)
 * [https://github.com/Jalian-Systems/Marathon](https://github.com/Jalian-Systems/Marathon)

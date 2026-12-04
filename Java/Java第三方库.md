@@ -248,6 +248,7 @@
 + 线程池 [https://github.com/acmenlt/dynamic-threadpool](https://github.com/acmenlt/dynamic-threadpool)
 + [https://github.com/opengoofy/hippo4j](https://github.com/opengoofy/hippo4j)
 + [https://github.com/dromara/dynamic-tp](https://github.com/dromara/dynamic-tp)
+    + [https://gitee.com/dromara/dynamic-tp](https://gitee.com/dromara/dynamic-tp)
 + 线程间消息传递 [https://github.com/lmax-exchange/disruptor](https://github.com/lmax-exchange/disruptor)
 + [https://github.com/alibaba/transmittable-thread-local](https://github.com/alibaba/transmittable-thread-local)
 + [https://github.com/real-logic/agrona](https://github.com/real-logic/agrona)

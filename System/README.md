@@ -773,6 +773,7 @@
 * [https://github.com/franklioxygen/MyTube](https://github.com/franklioxygen/MyTube)
 * [https://github.com/HoshinoSuzumi/chronoframe](https://github.com/HoshinoSuzumi/chronoframe)
 * [https://github.com/Afilmory/Afilmory](https://github.com/Afilmory/Afilmory)
+* [https://github.com/dexterchock/101movies](https://github.com/dexterchock/101movies)
 * 私人音乐服务 [https://github.com/chenqimiao/qm-music](https://github.com/chenqimiao/qm-music)
 * [https://github.com/aaronsuns/melarka](https://github.com/aaronsuns/melarka)
 * 音频编辑 [https://github.com/RylanBot/melody-workshop](https://github.com/RylanBot/melody-workshop)

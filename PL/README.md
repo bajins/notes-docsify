@@ -25,6 +25,8 @@
 - [https://github.com/AnsonZnl/RehabilitationGuide](https://github.com/AnsonZnl/RehabilitationGuide)
 - [https://github.com/i0Ek3/work-and-life-in-system](https://github.com/i0Ek3/work-and-life-in-system)
 - 副业 [https://github.com/bleedline/aimoneyhunter](https://github.com/bleedline/aimoneyhunter)
+- [https://github.com/liangdabiao/xhs-tool-sidehustle](https://github.com/liangdabiao/xhs-tool-sidehustle)
+    - [https://skills.liangdabiao.com](https://skills.liangdabiao.com)
 - [Solo 独立开发者社区](https://solo.xin)
 - [独立开发的100个想法](https://mp.weixin.qq.com/s/CarlaglmCszQiHI6qrjYNQ)
 - [https://javayhu.com](https://javayhu.com)

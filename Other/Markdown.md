@@ -544,6 +544,7 @@ string &operator+(const string& A,const string& B) //cpp
 
 * [https://github.com/joemccann/dillinger](https://github.com/joemccann/dillinger)
     * [https://dillinger.io](https://dillinger.io)
+* [https://github.com/cropflre/nowen-note](https://github.com/cropflre/nowen-note)
 * [https://tool.lu/markdown](https://tool.lu/markdown)
 * [https://github.com/jserme/mahua](https://github.com/jserme/mahua)
     * [http://mahua.jser.me](http://mahua.jser.me)
@@ -600,6 +601,7 @@ string &operator+(const string& A,const string& B) //cpp
     * [https://github.com/ydsuper/Typora_Free_Download](https://github.com/ydsuper/Typora_Free_Download)
     * [https://github.com/zogodo/typora-0.11.18](https://github.com/zogodo/typora-0.11.18)
 * [https://github.com/purocean/yn](https://github.com/purocean/yn) Yank-Note
+* [https://github.com/2716190547/zmark](https://github.com/2716190547/zmark)
 * [https://github.com/marktext/marktext](https://github.com/marktext/marktext)
     * [https://marktext.me](https://marktext.me)
 * [https://github.com/drl990114/MarkFlowy](https://github.com/drl990114/MarkFlowy)
@@ -620,6 +622,7 @@ string &operator+(const string& A,const string& B) //cpp
 * [https://github.com/rickstrahl/MarkdownMonster](https://github.com/rickstrahl/MarkdownMonster)
 * CLI [https://github.com/Textualize/frogmouth](https://github.com/Textualize/frogmouth)
 * 笔记 [https://github.com/laurent22/joplin](https://github.com/laurent22/joplin)
+* [https://github.com/Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD)
 * [https://github.com/TriliumNext/Trilium](https://github.com/TriliumNext/Trilium)
 * [https://github.com/KDE/ghostwriter](https://github.com/KDE/ghostwriter)
     * [https://invent.kde.org/office/ghostwriter](https://invent.kde.org/office/ghostwriter)
