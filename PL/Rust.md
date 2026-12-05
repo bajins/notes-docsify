@@ -494,6 +494,8 @@ check-revoke = false
 - [https://github.com/steffengy/schannel-rs](https://github.com/steffengy/schannel-rs)
 - [https://github.com/kornelski/rust-security-framework](https://github.com/kornelski/rust-security-framework)
 - [https://github.com/sfackler/rust-openssl](https://github.com/sfackler/rust-openssl)
+- 凭据存储 [https://github.com/open-source-cooperative/keyring-rs](https://github.com/open-source-cooperative/keyring-rs)
+- [https://github.com/stevelr/db-keystore](https://github.com/stevelr/db-keystore)
 - 串口 [https://github.com/dcuddeback/serial-rs](https://github.com/dcuddeback/serial-rs)
 - [https://gitlab.com/susurrus/serialport-rs](https://gitlab.com/susurrus/serialport-rs)
 - [https://github.com/serialport](https://github.com/serialport)

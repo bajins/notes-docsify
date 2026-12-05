@@ -569,6 +569,11 @@
 - [https://github.com/MoonTechLab/LunaTV](https://github.com/MoonTechLab/LunaTV)
     - [https://github.com/mtvpls/MoonTVPlus](https://github.com/mtvpls/MoonTVPlus)
     - [https://github.com/samqin123/MoonTV](https://github.com/samqin123/MoonTV)
+- 音频合成 [https://github.com/jameshball/osci-render](https://github.com/jameshball/osci-render)
+- LoFi音乐 [https://github.com/meel-hd/lofi-engine](https://github.com/meel-hd/lofi-engine)
+- 视频压缩 [https://github.com/JMS1717/8mb.local](https://github.com/JMS1717/8mb.local)
+- 视频压缩 [https://github.com/Wartybix/Constrict](https://github.com/Wartybix/Constrict)
+- 音频编辑 [https://github.com/pkalogiros/audiomass](https://github.com/pkalogiros/audiomass)
 
 
 **Potplayer**

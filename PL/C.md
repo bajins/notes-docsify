@@ -270,7 +270,6 @@
 * 集合 [https://github.com/ivanseidel/LinkedList](https://github.com/ivanseidel/LinkedList)
 * 测试 [https://github.com/mortie/snow](https://github.com/mortie/snow)
 * 缓冲区 [https://github.com/MaJerle/lwrb](https://github.com/MaJerle/lwrb)
-* eBPF [https://github.com/gojue/ecapture](https://github.com/gojue/ecapture)
 * 串行Flash通用驱动 [https://github.com/armink/SFUD](https://github.com/armink/SFUD)
 * SSH [https://github.com/libssh2/libssh2](https://github.com/libssh2/libssh2)
 * 布隆过滤器 [https://github.com/upbit/bloomfilter](https://github.com/upbit/bloomfilter)
