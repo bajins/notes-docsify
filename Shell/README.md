@@ -458,10 +458,14 @@ ssh -L 3458:localhost:3458 root@你的服务器IP
 **PC**
 
 * [https://github.com/nyakang/nyaterm](https://github.com/nyakang/nyaterm)
+* [https://github.com/t8y2/motty](https://github.com/t8y2/motty)
 * [https://github.com/TermoraDev/termora](https://github.com/TermoraDev/termora)
 * [https://github.com/wavetermdev/waveterm](https://github.com/wavetermdev/waveterm)
 * [https://github.com/binaricat/Netcatty](https://github.com/binaricat/Netcatty)
+* [https://github.com/rty813/nexterm](https://github.com/rty813/nexterm)
+* [https://github.com/vesaaa/vsterm](https://github.com/vesaaa/vsterm)
 * [https://www.termark.app](https://www.termark.app)
+    * [https://github.com/termark-app/termark](https://github.com/termark-app/termark)
 * [https://github.com/nashaofu/shell360](https://github.com/nashaofu/shell360)
 * [https://github.com/kingToolbox/WindTerm](https://github.com/kingToolbox/WindTerm)
     * [https://github.com/aoyiduo/woterm](https://github.com/aoyiduo/woterm)

@@ -368,12 +368,12 @@
 
 + [https://github.com/vicanso/cyberapi](https://github.com/vicanso/cyberapi)
 + [https://github.com/finch-xu/GetCat](https://github.com/finch-xu/GetCat)
++ [https://github.com/lakernote/EasyPostman](https://github.com/lakernote/EasyPostman)
 + [https://github.com/847850277/postman-gpui](https://github.com/847850277/postman-gpui)
-+ [https://github.com/Muhammad-Owais-Warsi/arc](https://github.com/Muhammad-Owais-Warsi/arc)
-+ [https://github.com/zkillua00/resolved](https://github.com/zkillua00/resolved)
 + [https://github.com/gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle)
 + [https://github.com/crizant/probe](https://github.com/crizant/probe)
-+ [https://github.com/lakernote/EasyPostman](https://github.com/lakernote/EasyPostman)
++ [https://github.com/Muhammad-Owais-Warsi/arc](https://github.com/Muhammad-Owais-Warsi/arc)
++ [https://github.com/zkillua00/resolved](https://github.com/zkillua00/resolved)
 + [https://github.com/mountain-loop/yaak](https://github.com/mountain-loop/yaak)
 + [https://github.com/hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)
     + [https://hoppscotch.io](https://hoppscotch.io)
@@ -543,6 +543,7 @@
 * [https://github.com/sql-ly/sqlly](https://github.com/sql-ly/sqlly)
 * [https://github.com/dbcat-app/dbcat](https://github.com/dbcat-app/dbcat)
 * [https://github.com/slashbaseide/slashbase](https://github.com/slashbaseide/slashbase)
+* [https://github.com/t8y2/dbx](https://github.com/t8y2/dbx)
 * [https://github.com/dbeaver/dbeaver](https://github.com/dbeaver/dbeaver)
     * [https://dbeaver.io](https://dbeaver.io)
     * [https://dbeaver.com/download/enterprise](https://dbeaver.com/download/enterprise)
@@ -572,7 +573,6 @@
     -Dlm.debug.mode=true
     ```
 * [https://github.com/gridex/gridex](https://github.com/gridex/gridex)
-* [https://github.com/t8y2/dbx](https://github.com/t8y2/dbx)
 * [https://github.com/Syngnat/GoNavi](https://github.com/Syngnat/GoNavi)
 * [https://github.com/timestored/qstudio](https://github.com/timestored/qstudio)
 * [https://github.com/shencangsheng/easydb_app](https://github.com/shencangsheng/easydb_app)

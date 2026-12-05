@@ -278,6 +278,7 @@
 * 代码高亮 [https://github.com/TelegramMessenger/libprisma](https://github.com/TelegramMessenger/libprisma)
 * FFI [https://github.com/trailofbits/pe-parse](https://github.com/trailofbits/pe-parse)
 * 系统托盘 [https://github.com/fcFn/traymond](https://github.com/fcFn/traymond)
+* 命令行 [https://github.com/chrisant996/clink](https://github.com/chrisant996/clink)
 
 
 
