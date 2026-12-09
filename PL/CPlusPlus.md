@@ -160,6 +160,7 @@
 * [https://github.com/assimp/assimp](https://github.com/assimp/assimp)
 * [https://github.com/OGRECave/ogre](https://github.com/OGRECave/ogre)
 * [https://github.com/RavEngine/RavEngine](https://github.com/RavEngine/RavEngine)
+* [https://github.com/zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)
 * 2D/PDF [https://github.com/google/skia](https://github.com/google/skia)
     * [https://github.com/JetBrains/skiko](https://github.com/JetBrains/skiko)
 * [https://github.com/JoeyDeVries/LearnOpenGL](https://github.com/JoeyDeVries/LearnOpenGL)

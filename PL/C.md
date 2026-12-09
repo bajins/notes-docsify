@@ -302,6 +302,8 @@
 * 正则表达式 [https://github.com/PCRE2Project/pcre2](https://github.com/PCRE2Project/pcre2)
 * 消息总线 [https://github.com/bus1/dbus-broker](https://github.com/bus1/dbus-broker)
     * [https://uyha.github.io/technical/dbus-systemd.html](https://uyha.github.io/technical/dbus-systemd.html)
+    * [D-Bus 学习](https://wlynxg.github.io/blog/p/d-bus-%E5%AD%A6%E4%B9%A0)
+* [https://github.com/varlink](https://github.com/varlink)
 * 动态加载链库 [https://github.com/fancycode/MemoryModule](https://github.com/fancycode/MemoryModule)
 * 计算器模拟器 [https://github.com/CE-Programming/CEmu](https://github.com/CE-Programming/CEmu)
 * [https://github.com/svenstaro/rofi-calc](https://github.com/svenstaro/rofi-calc)

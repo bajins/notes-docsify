@@ -239,6 +239,7 @@
 * [https://github.com/tonsky/FiraCode](https://github.com/tonsky/FiraCode)
 * [https://github.com/rsms/inter](https://github.com/rsms/inter)
 * [https://github.com/be5invis/Iosevka](https://github.com/be5invis/Iosevka)
+    * [https://github.com/anomalyco/openmono](https://github.com/anomalyco/openmono)
 * [https://github.com/IBM/plex](https://github.com/IBM/plex)
 * [https://www.freefaces.gallery](https://www.freefaces.gallery)
 * 高辨识度字体 [https://brailleinstitute.org/freefont](https://brailleinstitute.org/freefont)

@@ -154,6 +154,8 @@
 * [https://github.com/topjohnwu/Magisk](https://github.com/topjohnwu/Magisk)
     * [https://github.com/Zackptg5/MMT-Extended](https://github.com/Zackptg5/MMT-Extended)
     * [https://github.com/nakixii/Magisk_AsoulOpt](https://github.com/nakixii/Magisk_AsoulOpt)
+    * [https://github.com/JingMatrix/NeoZygisk](https://github.com/JingMatrix/NeoZygisk)
+        * [https://github.com/HSSkyBoy/NyaZygisk](https://github.com/HSSkyBoy/NyaZygisk)
 * EdXposed [https://github.com/ElderDrivers](https://github.com/ElderDrivers)
 * Riru [https://github.com/RikkaApps](https://github.com/RikkaApps)
 * 梦境框架 [https://github.com/canyie/Dreamland](https://github.com/canyie/Dreamland)

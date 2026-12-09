@@ -637,6 +637,8 @@ check-revoke = false
 - Windows Remote [https://github.com/Devolutions/IronRDP](https://github.com/Devolutions/IronRDP)
 - 图表 [https://github.com/vicanso/charts-rs](https://github.com/vicanso/charts-rs)
 - 同步原语 [https://github.com/amanieu/parking_lot](https://github.com/amanieu/parking_lot)
+- 上下文泛型 [https://github.com/contextgeneric/cgp](https://github.com/contextgeneric/cgp)
+- 编译器 [https://github.com/0xtlt/forge](https://github.com/0xtlt/forge)
 
 
 

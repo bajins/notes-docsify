@@ -682,6 +682,11 @@ if __name__ == "__main__":
 
 ## 打包
 
+* 编译成二进制 [https://github.com/xxnuo/py2dist](https://github.com/xxnuo/py2dist)
+* Python打包 [https://github.com/indygreg/pyoxidizer](https://github.com/indygreg/pyoxidizer)
+* Python打包 [https://github.com/TanixLu/pyfuze](https://github.com/TanixLu/pyfuze)
+
+
 ### PyInstalle
 
 > PyInstaller 是一个十分有用的第三方库，可以用来打包`Python`应用程序，

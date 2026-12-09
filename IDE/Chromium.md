@@ -28,42 +28,18 @@
 * User-Agent正则 [https://github.com/ua-parser/uap-core](https://github.com/ua-parser/uap-core)
 * 匿名跟踪测试 [https://firstpartysimulator.org](https://firstpartysimulator.org)
 * [https://github.com/libredirect](https://github.com/libredirect)
-* AI [https://github.com/debugtheworldbot/chromegemini](https://github.com/debugtheworldbot/chromegemini)
-* [https://github.com/Tabbit-Browser](https://github.com/Tabbit-Browser)
-    * [https://www.tabbit-ai.com](https://www.tabbit-ai.com)
-    * [https://www.tabbitbrowser.com](https://www.tabbitbrowser.com)
-* [https://github.com/citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
-* [https://github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
-* [https://github.com/handrew/browserpilot](https://github.com/handrew/browserpilot)
-* [https://github.com/mayt/browsergpt](https://github.com/mayt/browsergpt)
-* [https://github.com/Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
-* 无头浏览器 [https://github.com/lightpanda-io/browser](https://github.com/lightpanda-io/browser)
-* [https://github.com/daijro/camoufox](https://github.com/daijro/camoufox)
-* [https://github.com/jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser)
-* 虚拟浏览器 [https://github.com/m1k1o/neko](https://github.com/m1k1o/neko)
-
 
 
 - [ERR_UNSAFE_PORT浏览器安全端口问题无法访问的解决方案](https://blog.csdn.net/kjcxmx/article/details/118122483)
 - [Chrome 浏览器运行原理你了解多少？](https://mp.weixin.qq.com/s/wjrcO2Ej7BEThWVsCnXEtA)
 - [https://github.com/linxiaowu66/doumi-blog](https://github.com/linxiaowu66/doumi-blog)
     - [如何找到Chrome的Crash原因？](https://blog.5udou.cn/blog/detail/1711630845567)
+- HEVC硬解 [https://zhuanlan.zhihu.com/p/541082191](https://zhuanlan.zhihu.com/p/541082191)
+- Chrome架构 [https://juejin.cn/post/6985406475493441566](https://juejin.cn/post/6985406475493441566)
 
 
 
 > Manifest V2 被限制使用，在Chrome浏览器中输入地址：`chrome://flags/#allow-legacy-mv2-extensions`，将 `default` 改成 `enable` 即可启用 Manifest V2 兼容性
-* Web浏览器 [https://github.com/engramhq/browser](https://github.com/engramhq/browser)
-* Web浏览器 [https://github.com/pulse-browser/browser](https://github.com/pulse-browser/browser)
-* 硬件解码 [https://github.com/stazhu/enable-chromium-hevc-hardware-decoding/releases](https://github.com/stazhu/enable-chromium-hevc-hardware-decoding/releases)
-* 浏览器精简 [https://github.com/corbindavenport/just-the-browser](https://github.com/corbindavenport/just-the-browser)
-* 隐私浏览器 [https://github.com/botswin/BotBrowser](https://github.com/botswin/BotBrowser)
-* macOS浏览器 [https://github.com/nook-browser/Nook](https://github.com/nook-browser/Nook)
-* 浏览器 [https://github.com/floorp-projects/floorp](https://github.com/floorp-projects/floorp)
-* 自制浏览器 [https://github.com/zerox-dg/moon](https://github.com/zerox-dg/moon)
-* Tiddly浏览 [https://github.com/tiddlywiki/tiddlydesktop](https://github.com/tiddlywiki/tiddlydesktop)
-* 浏览器引擎 [https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project](https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project)
-* HEVC硬解 [https://zhuanlan.zhihu.com/p/541082191](https://zhuanlan.zhihu.com/p/541082191)
-* Chrome架构 [https://juejin.cn/post/6985406475493441566](https://juejin.cn/post/6985406475493441566)
 
 
 
@@ -102,7 +78,7 @@
 * [https://github.com/lyonna/ChromeOfflineInstallerDownloadAPI](https://github.com/lyonna/ChromeOfflineInstallerDownloadAPI)
     * [http://viewver.coolpage.biz/chrome.php](http://viewver.coolpage.biz/chrome.php)
 * 耍下 [https://github.com/icy37785/chrome_plus](https://github.com/icy37785/chrome_plus)
-
+* AI [https://github.com/debugtheworldbot/chromegemini](https://github.com/debugtheworldbot/chromegemini)
 
 
 **其他浏览器**
@@ -143,7 +119,15 @@
 * [https://github.com/zen-browser](https://github.com/zen-browser)
 * [https://github.com/imputnet/helium](https://github.com/imputnet/helium)
 * [https://orionbrowser.com](https://orionbrowser.com)
-
+* Web浏览器 [https://github.com/engramhq/browser](https://github.com/engramhq/browser)
+* Web浏览器 [https://github.com/pulse-browser/browser](https://github.com/pulse-browser/browser)
+* 浏览器精简 [https://github.com/corbindavenport/just-the-browser](https://github.com/corbindavenport/just-the-browser)
+* 隐私浏览器 [https://github.com/botswin/BotBrowser](https://github.com/botswin/BotBrowser)
+* macOS浏览器 [https://github.com/nook-browser/Nook](https://github.com/nook-browser/Nook)
+* 浏览器 [https://github.com/floorp-projects/floorp](https://github.com/floorp-projects/floorp)
+* 自制浏览器 [https://github.com/zerox-dg/moon](https://github.com/zerox-dg/moon)
+* Tiddly浏览 [https://github.com/tiddlywiki/tiddlydesktop](https://github.com/tiddlywiki/tiddlydesktop)
+* 浏览器引擎 [https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project](https://awesomekling.github.io/Ladybird-a-new-cross-platform-browser-project)
 
 
 - TOR [https://github.com/alecmuffett/real-world-onion-sites](https://github.com/alecmuffett/real-world-onion-sites)
@@ -278,14 +262,41 @@ chrome://flags/#enable-parallel-downloading
 > `Headless Browser`(无头的浏览器)是没有图形用户界面(GUI)的web浏览器，通常是通过编程或命令行界面来控制的
 
 + [https://github.com/topics/webdriver](https://github.com/topics/webdriver)
++ [https://w3c.github.io/webdriver](https://w3c.github.io/webdriver)
++ [https://github.com/mozilla/geckodriver](https://github.com/mozilla/geckodriver)
++ [https://github.com/topics/headless-browser](https://github.com/topics/headless-browser)
 
 
-* [https://w3c.github.io/webdriver](https://w3c.github.io/webdriver)
-* [Headless Browser](https://www.jianshu.com/p/11d519e2d0cb)
-* [https://github.com/mozilla/geckodriver](https://github.com/mozilla/geckodriver)
-* [https://github.com/topics/headless-browser](https://github.com/topics/headless-browser)
+* [https://github.com/lightpanda-io/browser](https://github.com/lightpanda-io/browser)
 * [https://github.com/browserless](https://github.com/browserless)
-
+* [https://github.com/h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)
+* [https://github.com/daijro/camoufox](https://github.com/daijro/camoufox)
+* [https://github.com/jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser)
+* [https://github.com/Tabbit-Browser](https://github.com/Tabbit-Browser)
+    * [https://www.tabbit-ai.com](https://www.tabbit-ai.com)
+    * [https://www.tabbitbrowser.com](https://www.tabbitbrowser.com)
+* 虚拟浏览器 [https://github.com/m1k1o/neko](https://github.com/m1k1o/neko)
+* 爬虫 [https://github.com/getmaxun/maxun](https://github.com/getmaxun/maxun)
+* [https://github.com/mendableai/firecrawl](https://github.com/mendableai/firecrawl)
+* [https://github.com/coder-hxl/x-crawl](https://github.com/coder-hxl/x-crawl)
+* [https://github.com/ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai)
+* [https://github.com/browserbase/stagehand](https://github.com/browserbase/stagehand)
+* [https://github.com/normal-computing/fuji-web](https://github.com/normal-computing/fuji-web)
+* [https://github.com/unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)
+* AI操作浏览器 [https://github.com/citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
+* [https://github.com/jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
+* [https://github.com/Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
+* [https://github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
+* [https://github.com/web-infra-dev/midscene](https://github.com/web-infra-dev/midscene)
+    * ~~[https://github.com/bytedance/ui-tars](https://github.com/bytedance/ui-tars)~~
+* [https://github.com/browser-use/browser-use](https://github.com/browser-use/browser-use)
+* [https://github.com/microsoft/CUAWright](https://github.com/microsoft/CUAWright)
+* ~~[https://github.com/BuilderIO/gpt-crawler](https://github.com/BuilderIO/gpt-crawler)~~
+* ~~[https://github.com/theredsix/cerebellum](https://github.com/theredsix/cerebellum)~~
+    * [https://github.com/theredsix/agent-browser-protocol](https://github.com/theredsix/agent-browser-protocol)
+* ~~[https://github.com/handrew/browserpilot](https://github.com/handrew/browserpilot)~~
+* ~~[https://github.com/mayt/browsergpt](https://github.com/mayt/browsergpt)~~
+* ~~[https://github.com/reworkd/tarsier](https://github.com/reworkd/tarsier)~~
 
 
 - 绕过五秒盾 [https://github.com/FlareSolverr/FlareSolverr](https://github.com/FlareSolverr/FlareSolverr)

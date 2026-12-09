@@ -63,30 +63,21 @@
 - [Python中的GIL机制详解](https://zhuanlan.zhihu.com/p/353555643)
 - [深挖python上下文管理——类的__init__、__enter__、__exit__、__del__在with下的表现](https://blog.csdn.net/qq_27884799/article/details/101535569)
 - [深入理解 Python 中的上下文管理器](https://www.cnblogs.com/wongbingming/p/10519553.html)
-
-```python
-test = Test() # 触发__del__
-with Test() as t: # 触发__exit__
-    pass
-```
-* 编程教程 [https://github.com/shibing624/python-tutorial](https://github.com/shibing624/python-tutorial)
-* 脚本集合 [https://github.com/metafy-social/daily-python-scripts](https://github.com/metafy-social/daily-python-scripts)
-* Python解释器 [https://github.com/blueloveth/pocketpy](https://github.com/blueloveth/pocketpy)
-* FastAPI模板 [https://github.com/s3rius/fastapi-template](https://github.com/s3rius/fastapi-template)
-* ABI审计 [https://github.com/trailofbits/abi3audit](https://github.com/trailofbits/abi3audit)
-* Python速查 [https://github.com/abdulmalikdev/pythoncheatsheet](https://github.com/abdulmalikdev/pythoncheatsheet)
-* 算法速查 [https://github.com/peterlamar/python-cp-cheatsheet](https://github.com/peterlamar/python-cp-cheatsheet)
-* Python迁移 [https://python3statement.github.io](https://python3statement.github.io)
-* Python2退役 [https://pythonclock.org](https://pythonclock.org)
-* Python历史 [https://zh.wikipedia.org/wiki/Python%E7%9A%84%E6%AD%B7%E5%8F%B2](https://zh.wikipedia.org/wiki/Python%E7%9A%84%E6%AD%B7%E5%8F%B2)
-* Python3原因 [https://snarky.ca/why-python-3-exists](https://snarky.ca/why-python-3-exists)
-* Python3迁移 [https://portingguide.readthedocs.io/en/latest/index.html](https://portingguide.readthedocs.io/en/latest/index.html)
-* Python迁移 [https://github.com/PyCQA/modernize](https://github.com/PyCQA/modernize)
-* Python兼容 [https://github.com/benjaminp/six](https://github.com/benjaminp/six)
-* Python打包 [https://github.com/TanixLu/pyfuze](https://github.com/TanixLu/pyfuze)
-* Python学习 [https://github.com/escapelife](https://github.com/escapelife)
-* Django工作流 [https://github.com/viewflow](https://github.com/viewflow)
-* 浏览器Python [https://github.com/pyscript](https://github.com/pyscript)
+- 编程教程 [https://github.com/shibing624/python-tutorial](https://github.com/shibing624/python-tutorial)
+- 脚本集合 [https://github.com/metafy-social/daily-python-scripts](https://github.com/metafy-social/daily-python-scripts)
+- Python解释器 [https://github.com/blueloveth/pocketpy](https://github.com/blueloveth/pocketpy)
+- FastAPI模板 [https://github.com/s3rius/fastapi-template](https://github.com/s3rius/fastapi-template)
+- ABI审计 [https://github.com/trailofbits/abi3audit](https://github.com/trailofbits/abi3audit)
+- Python速查 [https://github.com/abdulmalikdev/pythoncheatsheet](https://github.com/abdulmalikdev/pythoncheatsheet)
+- 算法速查 [https://github.com/peterlamar/python-cp-cheatsheet](https://github.com/peterlamar/python-cp-cheatsheet)
+- Python2退役 [https://pythonclock.org](https://pythonclock.org)
+- Python历史 [https://zh.wikipedia.org/wiki/Python%E7%9A%84%E6%AD%B7%E5%8F%B2](https://zh.wikipedia.org/wiki/python%E7%9A%84%E6%AD%B7%E5%8F%B2)
+- Python3原因 [https://snarky.ca/why-python-3-exists](https://snarky.ca/why-python-3-exists)
+- Python迁移 [https://python3statement.github.io](https://python3statement.github.io)
+- Python3迁移 [https://portingguide.readthedocs.io/en/latest/index.html](https://portingguide.readthedocs.io/en/latest/index.html)
+- Python学习 [https://github.com/escapelife](https://github.com/escapelife)
+- Django工作流 [https://github.com/viewflow](https://github.com/viewflow)
+- 浏览器Python [https://github.com/pyscript](https://github.com/pyscript)
 
 
 
@@ -135,12 +126,11 @@ with Test() as t: # 触发__exit__
 * [https://github.com/pyrefly-org/pyrefly](https://github.com/pyrefly-org/pyrefly)
 * [https://github.com/astral-sh/ty](https://github.com/astral-sh/ty)
 * [https://github.com/google/pytype](https://github.com/google/pytype)
-* 编译成二进制 [https://github.com/xxnuo/py2dist](https://github.com/xxnuo/py2dist)
-* Python打包 [https://github.com/indygreg/pyoxidizer](https://github.com/indygreg/pyoxidizer)
 * Python编译器 [https://github.com/exaloop/codon](https://github.com/exaloop/codon)
 * 浏览器Python [https://github.com/pyscript/pyscript](https://github.com/pyscript/pyscript)
 * Python解释器 [https://github.com/rustpython](https://github.com/rustpython)
-
+* Python迁移 [https://github.com/PyCQA/modernize](https://github.com/PyCQA/modernize)
+* Python兼容 [https://github.com/benjaminp/six](https://github.com/benjaminp/six)
 
 
 

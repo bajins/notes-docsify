@@ -6,6 +6,7 @@
 ## Flag
 
 + [https://github.com/apple/swift](https://github.com/apple/swift)
++ Mac配置指南 [https://github.com/zer0yu/mac-initialize](https://github.com/zer0yu/mac-initialize)
 
 
 * [https://github.com/pikacode/EBBannerView/blob/master/README_CHS.md](https://github.com/pikacode/EBBannerView/blob/master/README_CHS.md)

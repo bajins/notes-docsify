@@ -101,7 +101,7 @@
 * [https://github.com/linux-credentials/oo7](https://github.com/linux-credentials/oo7)
 * [https://github.com/jaraco/keyring](https://github.com/jaraco/keyring)
 * [https://github.com/danielrobbins/keychain](https://github.com/danielrobbins/keychain)
-* [https://gitlab.freedesktop.org/dbus/dbus-python](https://gitlab.freedesktop.org/dbus/dbus-python)
+* 进程间通信 [https://gitlab.freedesktop.org/dbus/dbus-python](https://gitlab.freedesktop.org/dbus/dbus-python)
 * [https://github.com/ldo/dbussy](https://github.com/ldo/dbussy)
 * [https://gitlab.com/takluyver/jeepney](https://gitlab.com/takluyver/jeepney)
 * [https://github.com/bluetooth-devices/dbus-fast](https://github.com/bluetooth-devices/dbus-fast)

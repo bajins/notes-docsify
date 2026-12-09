@@ -532,6 +532,8 @@
 + [https://github.com/mgramin/awesome-db-tools](https://github.com/mgramin/awesome-db-tools)
 
 
+* [https://github.com/feigeCode/navop](https://github.com/feigeCode/navop)
+* [https://github.com/yisier/rustgrid](https://github.com/yisier/rustgrid)
 * [https://github.com/ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve)
 * [https://github.com/sao-coding/locus](https://github.com/sao-coding/locus)
 * [https://github.com/fluxdb-alt/fluxDB](https://github.com/fluxdb-alt/fluxDB)
@@ -544,6 +546,7 @@
 * [https://github.com/dbcat-app/dbcat](https://github.com/dbcat-app/dbcat)
 * [https://github.com/slashbaseide/slashbase](https://github.com/slashbaseide/slashbase)
 * [https://github.com/t8y2/dbx](https://github.com/t8y2/dbx)
+* [https://github.com/Syngnat/GoNavi](https://github.com/Syngnat/GoNavi)
 * [https://github.com/dbeaver/dbeaver](https://github.com/dbeaver/dbeaver)
     * [https://dbeaver.io](https://dbeaver.io)
     * [https://dbeaver.com/download/enterprise](https://dbeaver.com/download/enterprise)
@@ -559,19 +562,22 @@
         * https://juejin.cn/post/7182192463157657656
     * [https://github.com/zufari4/dbeaver-license](https://github.com/zufari4/dbeaver-license)
     * [https://github.com/wgzhao/dbeaver-agent](https://github.com/wgzhao/dbeaver-agent)
+        * [https://gitee.com/wenguoxing/dbeaver-agent](https://gitee.com/wenguoxing/dbeaver-agent)
+        * [https://github.com/tttq/dbeaver-agent-new](https://github.com/tttq/dbeaver-agent-new)
+        * [https://github.com/L-Trump/dbeaver-agent](https://github.com/L-Trump/dbeaver-agent)
     * [https://github.com/oiltea/dbeaver-license](https://github.com/oiltea/dbeaver-license)
-    ```ini
-    ; 删除jre目录，安装jdk11或以上版本，把以下两行添加到`-vmargs`之前
-    -vm
-    C:\Program Files\Java\jdk-21\bin
-    -data
-    F:\workspace\DBeaverData
-    ; 解压dbeaver-agent-latest.zip到dbeaver同级目录，添以下行到文件末尾
-    -javaagent:../dbeaver-agent/dbeaver-agent.jar
-    -Xbootclasspath/a:../dbeaver-agent/dbeaver-agent.jar
-    -javaagent:../ja-netfilter-all/ja-netfilter.jar
-    -Dlm.debug.mode=true
-    ```
+```ini
+; 删除jre目录，安装jdk11或以上版本，把以下两行添加到`-vmargs`之前
+-vm
+C:\Program Files\Java\jdk-21\bin
+-data
+F:\workspace\DBeaverData
+; 解压dbeaver-agent-latest.zip到dbeaver同级目录，添以下行到文件末尾
+-javaagent:../dbeaver-agent/dbeaver-agent.jar
+-Xbootclasspath/a:../dbeaver-agent/dbeaver-agent.jar
+-javaagent:../ja-netfilter-all/ja-netfilter.jar
+-Dlm.debug.mode=true
+```
 * [https://github.com/gridex/gridex](https://github.com/gridex/gridex)
 * [https://github.com/Syngnat/GoNavi](https://github.com/Syngnat/GoNavi)
 * [https://github.com/timestored/qstudio](https://github.com/timestored/qstudio)
