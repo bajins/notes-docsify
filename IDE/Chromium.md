@@ -284,12 +284,16 @@ chrome://flags/#enable-parallel-downloading
 * [https://github.com/normal-computing/fuji-web](https://github.com/normal-computing/fuji-web)
 * [https://github.com/unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)
 * AI操作浏览器 [https://github.com/citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
+* [https://github.com/browseros-ai/BrowserOS](https://github.com/browseros-ai/BrowserOS)
+* [https://github.com/aeonfun/opendia](https://github.com/aeonfun/opendia)
+* [https://github.com/nanobrowser/nanobrowser](https://github.com/nanobrowser/nanobrowser)
 * [https://github.com/jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)
 * [https://github.com/Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill)
 * [https://github.com/vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 * [https://github.com/web-infra-dev/midscene](https://github.com/web-infra-dev/midscene)
     * ~~[https://github.com/bytedance/ui-tars](https://github.com/bytedance/ui-tars)~~
 * [https://github.com/browser-use/browser-use](https://github.com/browser-use/browser-use)
+* [https://github.com/Skyvern-AI/Skyvern](https://github.com/Skyvern-AI/Skyvern)
 * [https://github.com/microsoft/CUAWright](https://github.com/microsoft/CUAWright)
 * ~~[https://github.com/BuilderIO/gpt-crawler](https://github.com/BuilderIO/gpt-crawler)~~
 * ~~[https://github.com/theredsix/cerebellum](https://github.com/theredsix/cerebellum)~~

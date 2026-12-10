@@ -5,17 +5,6 @@
 
 ## Flag
 
-* [https://github.com/No-Github/Digital-Privacy](https://github.com/No-Github/Digital-Privacy)
-* 公共手册 [https://handbook.opencoreventures.com](https://handbook.opencoreventures.com)
-* [https://gitlab.com/gitlab-com/content-sites/handbook](https://gitlab.com/gitlab-com/content-sites/handbook)
-* [https://github.com/formbricks/formbricks](https://github.com/formbricks/formbricks)
-* 日程安排 [https://github.com/calcom/cal.com](https://github.com/calcom/cal.com)
-* 相机数据库 [https://github.com/leavestylecode/CameraDatabase](https://github.com/leavestylecode/CameraDatabase)
-* 信号干扰器 [https://github.com/EmenstaNougat/ESP32-BlueJammer](https://github.com/EmenstaNougat/ESP32-BlueJammer)
-* 追踪位置 [https://github.com/HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack)
-* [https://github.com/thewhiteh4t/seeker](https://github.com/thewhiteh4t/seeker)
-
-
 > 要乐观，要看好未来。因为乐观主义者会动手做事，而**世界是由动手去做的人决定的**。
 >> 悲观者看不到希望，就不去做事了，所以什么也不会改变，悲观预言就成真了；乐观者愿意做事，做了才有可能成功，所以成功属于乐观者。
 >>
@@ -29,6 +18,17 @@
 > 机器确实很高效，但有一个问题：它是刚性的，以既定的模式和线性速度运转，无法自动适应环境变化，也无法学习游戏规则。
 >
 > 你不是机器，你是人。你的特点应该是灵活应变，快速适应。你不要追求极致的努力，而是要找到最有价值的解决方案。你要专注于真正重要的因素：速度、效率或质量，不要迷恋枯燥乏味的工作。
+
+
+* [https://github.com/No-Github/Digital-Privacy](https://github.com/No-Github/Digital-Privacy)
+* 公共手册 [https://handbook.opencoreventures.com](https://handbook.opencoreventures.com)
+* [https://gitlab.com/gitlab-com/content-sites/handbook](https://gitlab.com/gitlab-com/content-sites/handbook)
+* [https://github.com/formbricks/formbricks](https://github.com/formbricks/formbricks)
+* 日程安排 [https://github.com/calcom/cal.com](https://github.com/calcom/cal.com)
+* 相机数据库 [https://github.com/leavestylecode/CameraDatabase](https://github.com/leavestylecode/CameraDatabase)
+* 信号干扰器 [https://github.com/EmenstaNougat/ESP32-BlueJammer](https://github.com/EmenstaNougat/ESP32-BlueJammer)
+* 追踪位置 [https://github.com/HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack)
+* [https://github.com/thewhiteh4t/seeker](https://github.com/thewhiteh4t/seeker)
 * 工具集 [https://github.com/fandesfyf/jamtools](https://github.com/fandesfyf/jamtools)
 * 数学动画 [https://github.com/ambrosiogabe/mathanimation](https://github.com/ambrosiogabe/mathanimation)
 * E5续订 [https://github.com/luoye663/e5](https://github.com/luoye663/e5)
@@ -39,33 +39,21 @@
 * 英语学习 [https://github.com/byoungd/english-level-up-tips](https://github.com/byoungd/english-level-up-tips)
 * 代码示例 [https://github.com/jimmycoding92/jimmycodingexamples](https://github.com/jimmycoding92/jimmycodingexamples)
 * 系统监控 [https://github.com/laixintao/mactop](https://github.com/laixintao/mactop)
-* 简历生成 [https://github.com/amruthpillai/reactive-resume](https://github.com/amruthpillai/reactive-resume)
 * 实时翻译 [https://github.com/sxzxs/real-time-translation-typing](https://github.com/sxzxs/real-time-translation-typing)
 * 表情图标 [https://github.com/microsoft/fluentui-emoji](https://github.com/microsoft/fluentui-emoji)
-* 笔记软件 [https://joplinapp.org](https://joplinapp.org)
 * 图像编辑器 [https://gimelstudio.github.io](https://gimelstudio.github.io)
 * 免费资源 [https://blog.upx8.com](https://blog.upx8.com)
 * GIMP年度报告 [https://www.gimp.org/news/2023/01/29/2022-annual-report](https://www.gimp.org/news/2023/01/29/2022-annual-report)
 * 画布工具 [https://utgd.net/article/9931](https://utgd.net/article/9931)
 * 在线工具箱 [https://tool.browser.qq.com](https://tool.browser.qq.com)
 * 屏幕录制 [https://recordscreen.io](https://recordscreen.io)
-* 笔记任务 [https://github.com/obsidian-tasks-group/obsidian-tasks](https://github.com/obsidian-tasks-group/obsidian-tasks)
-* 知识管理 [https://github.com/vincentdchan/cubytext](https://github.com/vincentdchan/cubytext)
 * 文字游戏 [https://github.com/doublespeakgames/adarkroom](https://github.com/doublespeakgames/adarkroom)
 * 开源指南 [https://github.com/eryajf/howtostartopensource](https://github.com/eryajf/howtostartopensource)
 * 竞赛百科 [https://github.com/oi-wiki/oi-wiki](https://github.com/oi-wiki/oi-wiki)
-* 笔记应用 [https://github.com/nuttyartist/notes](https://github.com/nuttyartist/notes)
-* 终端笔记 [https://github.com/araekiel/jot](https://github.com/araekiel/jot)
 * 乐理资料 [https://github.com/vpavlenko/study-music](https://github.com/vpavlenko/study-music)
-* 笔记软件 [https://github.com/gwgundersen/anno](https://github.com/gwgundersen/anno)
-* 笔记协作 [https://github.com/toeverything/affine](https://github.com/toeverything/affine)
 * 提问智慧 [https://github.com/tvvocold/how-to-ask-questions-the-smart-way](https://github.com/tvvocold/how-to-ask-questions-the-smart-way)
 * 时间线工具 [https://github.com/kochrt/markwhen](https://github.com/kochrt/markwhen)
-* 知识管理 [https://github.com/mdsilo/mdsilo](https://github.com/mdsilo/mdsilo)
 * RSS阅读 [https://github.com/yang991178/fluent-reader-lite](https://github.com/yang991178/fluent-reader-lite)
-* 绘图笔记 [https://github.com/mbrlabs/lorien](https://github.com/mbrlabs/lorien)
-* Git笔记 [https://github.com/batnoter/batnoter](https://github.com/batnoter/batnoter)
-* 知识管理 [https://github.com/fantasticit/think](https://github.com/fantasticit/think)
 * 写作助手 [https://github.com/onblog/bloghelper](https://github.com/onblog/bloghelper)
 * 模板生成 [https://mellarchy.github.io/xeeg](https://mellarchy.github.io/xeeg)
 * 文本搜索 [https://gitee.com/dotnetchina/TextLocator](https://gitee.com/dotnetchina/TextLocator)
@@ -75,11 +63,9 @@
 * 菜品溯源 [https://gitee.com/lxjchina/traceability-report-of-dishes](https://gitee.com/lxjchina/traceability-report-of-dishes)
 * 在线录屏 [https://toolwa.com/record](https://toolwa.com/record)
 * 开发者调查 [https://survey.stackoverflow.co](https://survey.stackoverflow.co)
-* 简历例句 [https://github.com/resumejob/awesome-resume](https://github.com/resumejob/awesome-resume)
 * 浏览器工具 [https://github.com/aghyad97/browserytools](https://github.com/aghyad97/browserytools)
 * 文档分享 [https://github.com/mfts/papermark](https://github.com/mfts/papermark)
 * 工具合集 [https://github.com/yaolifeng0629/awesome-independent-tools](https://github.com/yaolifeng0629/awesome-independent-tools)
-* 笔记应用 [https://github.com/dullage/flatnotes](https://github.com/dullage/flatnotes)
 * 配色工具 [https://github.com/lcpmgh/colors](https://github.com/lcpmgh/colors)
 * 开发者工具箱 [https://github.com/star7th/jisuxiang](https://github.com/star7th/jisuxiang)
 * Wiki平台 [https://github.com/leomoon-studios/wiki-go](https://github.com/leomoon-studios/wiki-go)
@@ -90,7 +76,6 @@
 * 协作平台 [https://github.com/colanode/colanode](https://github.com/colanode/colanode)
 * 面试题 [https://github.com/0voice/Campus_recruitment_interview_questions](https://github.com/0voice/Campus_recruitment_interview_questions)
 * 菜谱 [https://github.com/Gar-b-age/CookLikeHOC](https://github.com/Gar-b-age/CookLikeHOC)
-* 笔记应用 [https://github.com/sheshbabu/zen](https://github.com/sheshbabu/zen)
 * 编程客户端 [https://github.com/slopus/happy](https://github.com/slopus/happy)
 * 个人知识库 [https://zkv549gmz8.feishu.cn/wiki/PzUsw69neimLuakaz4Wc85mwnBe](https://zkv549gmz8.feishu.cn/wiki/PzUsw69neimLuakaz4Wc85mwnBe)
 * 隐私协议 [https://chatgptnb.com/privacy-policy-generator](https://chatgptnb.com/privacy-policy-generator)
@@ -99,7 +84,6 @@
 * 网速测试 [https://www.speedtest.net/zh-Hans](https://www.speedtest.net/zh-Hans)
 * 目录树工具 [https://github.com/itchaox/annotree](https://github.com/itchaox/annotree)
 * 3D建模软件 [https://github.com/freecad/freecad](https://github.com/freecad/freecad)
-* 简历生成 [https://github.com/ppresume/community](https://github.com/ppresume/community)
 * 教材资源 [https://github.com/tapxworld/chinatextbook](https://github.com/tapxworld/chinatextbook)
 * 生产力工具 [https://github.com/revezone/revezone](https://github.com/revezone/revezone)
 * 国产工具合集 [https://github.com/ysztcn](https://github.com/ysztcn)

@@ -410,11 +410,14 @@
 
 ## 音视频
 
-+ [https://github.com/topics/music-app](https://github.com/topics/music-app)
-
-
 - [https://cue-splitter.medieval.it](https://cue-splitter.medieval.it)
 - [http://www.medieval.it/cuesplitter-pc/menu-id-71.html](http://www.medieval.it/cuesplitter-pc/menu-id-71.html)
+- [https://github.com/itisyang/playerdemo](https://github.com/itisyang/playerdemo)
+
+
+### 播放器
+
++ [https://github.com/topics/music-app](https://github.com/topics/music-app)
 
 
 * [https://sourceforge.net/projects/deadbeef](https://sourceforge.net/projects/deadbeef)
@@ -452,6 +455,7 @@
 * MPC-BE [https://sourceforge.net/projects/mpcbe](https://sourceforge.net/projects/mpcbe)
 * MPC-HC [https://github.com/clsid2/mpc-hc](https://github.com/clsid2/mpc-hc)
     * [https://sourceforge.net/projects/mpc-hc](https://sourceforge.net/projects/mpc-hc)
+* [https://github.com/mpc-qt/mpc-qt](https://github.com/mpc-qt/mpc-qt)
 * AIMP [https://aimp.ru](https://aimp.ru)
 * VLC [https://www.videolan.org](https://www.videolan.org)
 * [https://sourceforge.net/projects/qtav](https://sourceforge.net/projects/qtav)
@@ -468,10 +472,45 @@
 * [https://www.un4seen.com](https://www.un4seen.com)
 * [https://github.com/sonorahq/sonora](https://github.com/sonorahq/sonora)
     * [https://github.com/sonorahq/gpui](https://github.com/sonorahq/gpui)
+* [https://github.com/SpaceJamp/Open-Player](https://github.com/SpaceJamp/Open-Player)
+* [https://github.com/josephkim-arch/omaplayer](https://github.com/josephkim-arch/omaplayer)
+* [https://github.com/woffko/rvp](https://github.com/woffko/rvp)
+* [https://github.com/winampdesktop/winamp](https://github.com/winampdesktop/winamp)
 * 3D电影 [https://github.com/marlam/bino](https://github.com/marlam/bino)
     * [https://github.com/ThreeDeeJay/bino](https://github.com/ThreeDeeJay/bino)
 * [https://www.3dtv.at/Downloads](https://www.3dtv.at/Downloads)
+* 弹幕播放器 [https://github.com/kikoplayproject/kikoplay](https://github.com/kikoplayproject/kikoplay)
+* 电视播放 [https://github.com/orion-lib/OrionTV](https://github.com/orion-lib/OrionTV)
+* 音乐播放 [https://github.com/BlackHatDevX/openspot-music-app](https://github.com/BlackHatDevX/openspot-music-app)
+* [https://github.com/zhongyang219/musicplayer2](https://github.com/zhongyang219/musicplayer2)
+* [https://github.com/losses/rune](https://github.com/losses/rune)
+* 网易云播放 [https://github.com/qier222/yesplaymusic](https://github.com/qier222/yesplaymusic)
 
+
+**Potplayer**
+
+* [https://potplayer.tv](https://potplayer.tv)
+    * [https://potplayer.one](https://potplayer.one)
+    * [https://potplayer.info](https://potplayer.info)
+    * [http://www.potplayercn.com](http://www.potplayercn.com)
+* [Public Version 32-bit](https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup.exe)
+* [Public Version 64-bit](https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup64.exe)
+* [Developer Version 32-bit](https://t1.daumcdn.net/potplayer/beta/PotPlayerSetup.exe)
+* [Developer Version 64-bit](https://t1.daumcdn.net/potplayer/beta/PotPlayerSetup64.exe)
+* [解码组件包（Open Codec）只要提取HEVC(H265)解码器(FFmpeg.dll) 32-bit](https://t1.daumcdn.net/potplayer/PotPlayer/Codec/OpenCodecSetup.exe)
+* [解码组件包（Open Codec）只要提取HEVC(H265)解码器(FFmpeg.dll) 64-bit](https://t1.daumcdn.net/potplayer/PotPlayer/Codec/OpenCodecSetup64.exe)
+* [DTS音频解码器（FFmpegMininum.dll） 32-bit](https://get.daum.net/PotPlayer/v4/Module/FFmpeg/FFmpegMininum.dll)
+* [DTS音频解码器（FFmpegMininum.dll） 64-bit](https://get.daum.net/PotPlayer64/v4/Module/FFmpeg/FFmpegMininum64.dll)
+* [https://github.com/xinshengxia/jubo-live-rust](https://github.com/xinshengxia/jubo-live-rust)
+* [https://github.com/aaayeaaa-P1WS/PotSync](https://github.com/aaayeaaa-P1WS/PotSync)
+
+> 以上是官网下载地址，将`DNS`改为`8.8.8.8`就可以顺利下载了，若为默认的自动模式（国内DNS）则无法下载。或者使用迅雷下载
+
+* [https://www.lanzoui.com/b0f1k59qh](https://www.lanzoui.com/b0f1k59qh)
+* [https://jm.wmzhe.com](https://jm.wmzhe.com)
+
+
+### 编辑器
 
 - [https://github.com/Chocobozzz/PeerTube](https://github.com/Chocobozzz/PeerTube)
     - [https://framagit.org/framasoft/peertube/search-index](https://framagit.org/framasoft/peertube/search-index)
@@ -504,65 +543,48 @@
     - [https://sourceforge.net/projects/gmkvextractgui](https://sourceforge.net/projects/gmkvextractgui)
 - YouTube [https://github.com/FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube)
 - [https://github.com/iv-org/invidious](https://github.com/iv-org/invidious)
-- 直播录制 [https://github.com/WhiteMinds/LiveAutoRecord](https://github.com/WhiteMinds/LiveAutoRecord)
-- [https://github.com/chenfan0/fideo-live-record](https://github.com/chenfan0/fideo-live-record)
-- 录屏GIF [https://github.com/nickemanarin/screentogif](https://github.com/nickemanarin/screentogif)
-- GIF录屏 [https://github.com/aardio/gif123](https://github.com/aardio/gif123)
 - 交互乐谱 [https://github.com/ossia/score](https://github.com/ossia/score)
-- 媒体服务 [https://github.com/misakafxxk/misakaf_emby](https://github.com/misakafxxk/misakaf_emby)
-- 媒体管理 [https://github.com/dusk-labs/dim](https://github.com/dusk-labs/dim)
 - 视频监控 [https://github.com/dlandon/zoneminder.machine.learning](https://github.com/dlandon/zoneminder.machine.learning)
 - 媒体代理 [https://github.com/luckypuppy514/jproxy](https://github.com/luckypuppy514/jproxy)
-- 媒体服务器 [https://github.com/cloudbox/cloudbox](https://github.com/cloudbox/cloudbox)
 - 音频同步 [https://github.com/haileys/bark](https://github.com/haileys/bark)
-- 媒体管理指南 [https://github.com/trash-/guides](https://github.com/trash-/guides)
 - 媒体百科 [https://github.com/servarr/wiki](https://github.com/servarr/wiki)
-- 媒体请求 [https://github.com/tidusjar/ombi](https://github.com/tidusjar/ombi)
+- 媒体管理 [https://github.com/dusk-labs/dim](https://github.com/dusk-labs/dim)
+- 媒体管理指南 [https://github.com/trash-/guides](https://github.com/trash-/guides)
+- 媒体管理工具 [https://zhuanlan.zhihu.com/p/436060257](https://zhuanlan.zhihu.com/p/436060257)
 - 电影管理 [https://github.com/radarr/radarr](https://github.com/radarr/radarr)
+- 媒体请求 [https://github.com/tidusjar/ombi](https://github.com/tidusjar/ombi)
 - 媒体请求 [https://github.com/sct/overseerr](https://github.com/sct/overseerr)
 - 媒体请求 [https://github.com/fallenbagel/jellyseerr](https://github.com/fallenbagel/jellyseerr)
 - 通知脚本 [https://github.com/canoziia/sonarrnotification](https://github.com/canoziia/sonarrnotification)
-- 视频转码 [https://github.com/handbrake/handbrake](https://github.com/handbrake/handbrake)
-- 媒体播放器 [https://github.com/clsid2/mpc-hc/releases](https://github.com/clsid2/mpc-hc/releases)
-- 音乐服务器 [https://github.com/navidrome/navidrome](https://github.com/navidrome/navidrome)
-- 音乐播放器 [https://github.com/zhongyang219/musicplayer2](https://github.com/zhongyang219/musicplayer2)
 - 音乐伴奏 [https://github.com/jjazzboss/jjazzlab-x](https://github.com/jjazzboss/jjazzlab-x)
 - 白噪音应用 [https://github.com/jenius-apps/ambie](https://github.com/jenius-apps/ambie)
 - 音量控制 [https://github.com/file-new-project/eartrumpet](https://github.com/file-new-project/eartrumpet)
 - 媒体中心 [https://github.com/xbmc/xbmc](https://github.com/xbmc/xbmc)
 - 虚拟声卡 [https://vb-audio.com/Cable](https://vb-audio.com/Cable)
-- 弹幕播放器 [https://github.com/kikoplayproject/kikoplay](https://github.com/kikoplayproject/kikoplay)
-- 视频播放器 [https://mpv.io/installation](https://mpv.io/installation)
-- FFmpeg原理 [https://ffmpeg.xianwaizhiyin.net](https://ffmpeg.xianwaizhiyin.net)
+- 媒体服务 [https://github.com/misakafxxk/misakaf_emby](https://github.com/misakafxxk/misakaf_emby)
+- 媒体服务器 [https://github.com/cloudbox/cloudbox](https://github.com/cloudbox/cloudbox)
+- 音乐服务器 [https://github.com/navidrome/navidrome](https://github.com/navidrome/navidrome)
+- 媒体服务器 [https://github.com/zoriya/kyoo](https://github.com/zoriya/kyoo)
+- 音乐API服务 [https://github.com/lxmusics/lx-music-api-server-python](https://github.com/lxmusics/lx-music-api-server-python)
+- 视频流媒体 [https://www.plex.tv](https://www.plex.tv)
+    - PLEX影音配置 [https://zhuanlan.zhihu.com/p/609435128](https://zhuanlan.zhihu.com/p/609435128)
+- 音频串流 [https://github.com/std-microblock/audivis-relay](https://github.com/std-microblock/audivis-relay)
 - 视频推流 [https://www.cnblogs.com/2944014083-zhiyu/p/14873976.html](https://www.cnblogs.com/2944014083-zhiyu/p/14873976.html)
 - 视频推拉流 [https://www.jianshu.com/p/6f6d7d336353](https://www.jianshu.com/p/6f6d7d336353)
 - 流媒体协议 [https://www.cnblogs.com/innershare/p/10845142.html](https://www.cnblogs.com/innershare/p/10845142.html)
+- 视频转码 [https://github.com/handbrake/handbrake](https://github.com/handbrake/handbrake)
 - 视频转换 [https://www.any-video-converter.com/cn](https://www.any-video-converter.com/cn)
-- FFmpeg界面 [https://github.com/Lake1059/FFmpegFreeUI](https://github.com/Lake1059/FFmpegFreeUI)
-- 音频混音 [https://voicemeeter.com/voicemeeter-for-online-conferencing](https://voicemeeter.com/voicemeeter-for-online-conferencing)
 - 音视频处理 [https://github.com/arenascats/MarukoToolbox-Rewrite](https://github.com/arenascats/MarukoToolbox-Rewrite)
-- 投屏工具 [https://github.com/stupside/castor](https://github.com/stupside/castor)
-- 视频流媒体 [https://www.plex.tv](https://www.plex.tv)
-- 媒体服务器 [https://github.com/zoriya/kyoo](https://github.com/zoriya/kyoo)
-- 屏幕录制 [https://github.com/lihaoyun6/quickrecorder](https://github.com/lihaoyun6/quickrecorder)
-- 直播录制 [https://github.com/hua0512/stream-rec](https://github.com/hua0512/stream-rec)
-- IPTV源 [https://github.com/guovin/tv](https://github.com/guovin/tv)
 - 视频处理 [https://github.com/271374667/videofusion](https://github.com/271374667/videofusion)
+- 音频混音 [https://voicemeeter.com/voicemeeter-for-online-conferencing](https://voicemeeter.com/voicemeeter-for-online-conferencing)
+- 投屏工具 [https://github.com/stupside/castor](https://github.com/stupside/castor)
 - 视频搜索 [https://github.com/bestzwei/libretv](https://github.com/bestzwei/libretv)
 - 歌声合成 [https://github.com/stakira/openutau](https://github.com/stakira/openutau)
-- 音乐播放 [https://github.com/BlackHatDevX/openspot-music-app](https://github.com/BlackHatDevX/openspot-music-app)
-- 电视播放 [https://github.com/orion-lib/OrionTV](https://github.com/orion-lib/OrionTV)
-- 音频串流 [https://github.com/std-microblock/audivis-relay](https://github.com/std-microblock/audivis-relay)
+- FFmpeg原理 [https://ffmpeg.xianwaizhiyin.net](https://ffmpeg.xianwaizhiyin.net)
+- FFmpeg界面 [https://github.com/Lake1059/FFmpegFreeUI](https://github.com/Lake1059/FFmpegFreeUI)
 - FFmpeg命令 [https://amiaopensource.github.io/ffmprovisr](https://amiaopensource.github.io/ffmprovisr)
-- 录屏工具 [https://www.cockos.com/licecap](https://www.cockos.com/licecap)
 - 弹幕追番 [https://github.com/open-ani/ani](https://github.com/open-ani/ani)
-- 网易云播放 [https://github.com/qier222/yesplaymusic](https://github.com/qier222/yesplaymusic)
-- 音乐播放器 [https://github.com/losses/rune](https://github.com/losses/rune)
-- 音乐API服务 [https://github.com/lxmusics/lx-music-api-server-python](https://github.com/lxmusics/lx-music-api-server-python)
-- 媒体播放器 [https://github.com/winampdesktop/winamp](https://github.com/winampdesktop/winamp)
 - KODI配置 [https://zhuanlan.zhihu.com/p/469759517](https://zhuanlan.zhihu.com/p/469759517)
-- 媒体管理工具 [https://zhuanlan.zhihu.com/p/436060257](https://zhuanlan.zhihu.com/p/436060257)
-- PLEX影音配置 [https://zhuanlan.zhihu.com/p/609435128](https://zhuanlan.zhihu.com/p/609435128)
 - [https://github.com/Minireel/HGhub](https://github.com/Minireel/HGhub)
     - [https://github.com/Kepler16f/HGhub](https://github.com/Kepler16f/HGhub)
     - [https://github.com/zxsos/HGhubX](https://github.com/zxsos/HGhubX)
@@ -574,29 +596,7 @@
 - 视频压缩 [https://github.com/JMS1717/8mb.local](https://github.com/JMS1717/8mb.local)
 - 视频压缩 [https://github.com/Wartybix/Constrict](https://github.com/Wartybix/Constrict)
 - 音频编辑 [https://github.com/pkalogiros/audiomass](https://github.com/pkalogiros/audiomass)
-
-
-**Potplayer**
-
-* [https://potplayer.tv](https://potplayer.tv)
-    * [https://potplayer.one](https://potplayer.one)
-    * [https://potplayer.info](https://potplayer.info)
-    * [http://www.potplayercn.com](http://www.potplayercn.com)
-* [Public Version 32-bit](https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup.exe)
-* [Public Version 64-bit](https://t1.daumcdn.net/potplayer/PotPlayer/Version/Latest/PotPlayerSetup64.exe)
-* [Developer Version 32-bit](https://t1.daumcdn.net/potplayer/beta/PotPlayerSetup.exe)
-* [Developer Version 64-bit](https://t1.daumcdn.net/potplayer/beta/PotPlayerSetup64.exe)
-* [解码组件包（Open Codec）只要提取HEVC(H265)解码器(FFmpeg.dll) 32-bit](https://t1.daumcdn.net/potplayer/PotPlayer/Codec/OpenCodecSetup.exe)
-* [解码组件包（Open Codec）只要提取HEVC(H265)解码器(FFmpeg.dll) 64-bit](https://t1.daumcdn.net/potplayer/PotPlayer/Codec/OpenCodecSetup64.exe)
-* [DTS音频解码器（FFmpegMininum.dll） 32-bit](https://get.daum.net/PotPlayer/v4/Module/FFmpeg/FFmpegMininum.dll)
-* [DTS音频解码器（FFmpegMininum.dll） 64-bit](https://get.daum.net/PotPlayer64/v4/Module/FFmpeg/FFmpegMininum64.dll)
-
-> 以上是官网下载地址，将`DNS`改为`8.8.8.8`就可以顺利下载了，若为默认的自动模式（国内DNS）则无法下载。或者使用迅雷下载
-
-* [https://www.lanzoui.com/b0f1k59qh](https://www.lanzoui.com/b0f1k59qh)
-* [https://jm.wmzhe.com](https://jm.wmzhe.com)
-
-
+- 像素动画 [https://github.com/aseprite/aseprite](https://github.com/aseprite/aseprite)
 
 
 ### 录屏
@@ -606,26 +606,33 @@
 + [https://github.com/topics/video-recording](https://github.com/topics/video-recording)
 
 
-* [https://github.com/027xiguapi/pear-rec](https://github.com/027xiguapi/pear-rec)
-* [https://github.com/obsproject/obs-studio](https://github.com/obsproject/obs-studio)
-* [https://github.com/blueberrycongee/CursorLens](https://github.com/blueberrycongee/CursorLens)
-* [https://github.com/siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen)
-* [https://github.com/aseprite/aseprite](https://github.com/aseprite/aseprite)
 * [https://github.com/akon47/ScreenRecorder](https://github.com/akon47/ScreenRecorder)
+* [https://github.com/xavier111222/ScreenRecorder](https://github.com/xavier111222/ScreenRecorder)
+* ~~[https://github.com/MathewSachin/Captura](https://github.com/MathewSachin/Captura)~~
+    * [https://mathewsachin.github.io/tools/captura](https://mathewsachin.github.io/tools/captura)
+    * [https://github.com/grandixximo/nCaptura](https://github.com/grandixximo/nCaptura)
+* [https://github.com/nsgo-dev/reel-app](https://github.com/nsgo-dev/reel-app)
+* [https://github.com/obsproject/obs-studio](https://github.com/obsproject/obs-studio)
 * [https://github.com/CapSoftware/Cap](https://github.com/CapSoftware/Cap)
-* [https://github.com/wulkano/Kap](https://github.com/wulkano/Kap)
 * [https://github.com/webadderall/Recordly](https://github.com/webadderall/Recordly)
+* [https://github.com/Razee4315/Vuoom](https://github.com/Razee4315/Vuoom)
+* ~~[https://github.com/siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen)~~
+    * [https://github.com/getopenscreen/openscreen](https://github.com/getopenscreen/openscreen)
+* [https://github.com/wulkano/Kap](https://github.com/wulkano/Kap)
+* [https://github.com/027xiguapi/pear-rec](https://github.com/027xiguapi/pear-rec)
 * 班迪录屏Bandicam [https://www.bandicam.com](https://www.bandicam.com)
 * 傲软录屏ApowerREC [https://www.apowersoft.com](https://www.apowersoft.com)
 * [https://fraps.com](https://fraps.com)
 * [https://exkode.com/dxtory-features-en.html](https://exkode.com/dxtory-features-en.html)
 * Snagit/Camtasia [https://www.techsmith.com](https://www.techsmith.com)
     * [https://www.snagit.com](https://www.snagit.com)
-* [https://www.nvidia.com/en-us/geforce/geforce-experience/shadowplay](https://www.nvidia.com/en-us/geforce/geforce-experience/shadowplay)
-* [https://www.nvidia.cn/geforce/geforce-experience/shadowplay](https://www.nvidia.cn/geforce/geforce-experience/shadowplay)
 * EVCapture [https://www.ieway.cn/evcapture.html](https://www.ieway.cn/evcapture.html)
 * [https://lusun.com](https://lusun.com)
 * ZD Screen Recorder [http://www.zdsoft.com](http://www.zdsoft.com)
+* 录制GIF [https://github.com/aardio/gif123](https://github.com/aardio/gif123)
+* [https://www.cockos.com/licecap](https://www.cockos.com/licecap)
+* 直播录制 [https://github.com/WhiteMinds/LiveAutoRecord](https://github.com/WhiteMinds/LiveAutoRecord)
+* [https://github.com/chenfan0/fideo-live-record](https://github.com/chenfan0/fideo-live-record)
 
 
 
@@ -779,7 +786,7 @@
 
 
 * [https://github.com/flameshot-org/flameshot](https://github.com/flameshot-org/flameshot)
-* [https://github.com/ShareX](https://github.com/ShareX)
+* [https://github.com/ShareX/ShareX](https://github.com/ShareX/ShareX)
 * [https://github.com/greenshot](https://github.com/greenshot)
 * [https://github.com/ckaiser/Lightscreen](https://github.com/ckaiser/Lightscreen)
 * Lightshot [https://app.prntscr.com](https://app.prntscr.com)

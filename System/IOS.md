@@ -71,6 +71,7 @@
 - [https://github.com/jsattler/BetterCapture](https://github.com/jsattler/BetterCapture)
 - [https://github.com/ronaldo-avalos/Maya](https://github.com/ronaldo-avalos/Maya)
 - [https://github.com/icloudza/caplo](https://github.com/icloudza/caplo)
+- [https://github.com/lihaoyun6/quickrecorder](https://github.com/lihaoyun6/quickrecorder)
 - 画板 [https://github.com/joshlin2201/itspaint](https://github.com/joshlin2201/itspaint)
 - 视频转GIF [https://github.com/sindresorhus/Gifski](https://github.com/sindresorhus/Gifski)
 - 窗口管理 [https://github.com/MrKai77/Loop](https://github.com/MrKai77/Loop)

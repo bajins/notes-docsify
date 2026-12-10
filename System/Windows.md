@@ -142,7 +142,13 @@ powercfg /batteryreport /output "Desktop\battery-report.html"
 + [https://github.com/search?q=Optimize-Windows](https://github.com/search?q=Optimize-Windows)
 
 
-* cleanmgr 磁盘属性 → 磁盘清理
+> 按`Win + R`输入`cleanmgr`并回车，选择`C:`盘后点击确定。点击左下角的清理系统文件，再次选择`C:`盘并点击确定。在列表中勾选设备驱动程序包（Device driver packages），点击确定并确认删除。
+
+> 运行`pnputil /enum-drivers`查看已安装驱动包及对应的`oemXX.inf`名称。确认要移除的旧包后，执行`pnputil /delete-driver oemXX.inf /uninstall`必要时可加 /force，但风险较高）。
+
+
+* 驱动管理 [https://github.com/lostindark/driverstoreExplorer](https://github.com/lostindark/driverstoreExplorer)
+    * [https://github.com/Hanatarou/DriverStoreManager](https://github.com/Hanatarou/DriverStoreManager)
 * Dism++ [https://github.com/Chuyu-Team](https://github.com/Chuyu-Team)
 * [https://github.com/ZyperWave/ZyperWinOptimize](https://github.com/ZyperWave/ZyperWinOptimize)
 * [https://github.com/5cover/WinClean](https://github.com/5cover/WinClean)

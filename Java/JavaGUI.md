@@ -74,6 +74,7 @@
 - [https://github.com/jfree/jfreesvg](https://github.com/jfree/jfreesvg)
 - [https://github.com/hervegirod/fxsvgimage](https://github.com/hervegirod/fxsvgimage)
 - [https://github.com/HanSolo/svgconverter](https://github.com/HanSolo/svgconverter)
+- 矢量动画 [https://github.com/lottie4j/lottie4j](https://github.com/lottie4j/lottie4j)
 - 图标包 [https://github.com/kordamp/ikonli](https://github.com/kordamp/ikonli) `[Java/JavaFX/Swing 图标]`
 - 扁平UI [https://github.com/JFormDesigner/FlatLaf](https://github.com/JFormDesigner/FlatLaf) `[Swing]`
 - UI 控件 [https://github.com/controlsfx/controlsfx](https://github.com/controlsfx/controlsfx) `[JavaFX]`

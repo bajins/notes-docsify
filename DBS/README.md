@@ -447,17 +447,6 @@
 
 
 
-### 搜索引擎/分析系统
-
-* [https://github.com/elastic/elasticsearch](https://github.com/elastic/elasticsearch)
-* [https://github.com/apache/solr](https://github.com/apache/solr)
-* [https://github.com/apache/kafka](https://github.com/apache/kafka)
-* [https://github.com/apache/atlas](https://github.com/apache/atlas)
-* [https://github.com/MarquezProject/marquez](https://github.com/MarquezProject/marquez)
-* [https://github.com/yyun543/minidb](https://github.com/yyun543/minidb)
-
-
-
 ### 其他特殊用途数据库/存储
 
 * [https://github.com/etcd-io/bbolt](https://github.com/etcd-io/bbolt) (嵌入式 - Go)

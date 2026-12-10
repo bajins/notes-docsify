@@ -673,7 +673,6 @@ check-revoke = false
 * 游戏服务器 [https://github.com/feather-rs/feather](https://github.com/feather-rs/feather)
 * 内核封装 [https://github.com/docfate111/penguincrab](https://github.com/docfate111/penguincrab)
 * 热重载库 [https://github.com/rksm/hot-lib-reloader-rs](https://github.com/rksm/hot-lib-reloader-rs)
-* UI工具包 [https://github.com/linebender/druid](https://github.com/linebender/druid)
 * 异步编程 [https://github.com/npuichigo/exec-rs](https://github.com/npuichigo/exec-rs)
 * 异步运行时 [https://github.com/aral-rs/aral](https://github.com/aral-rs/aral)
 * 响应式运行时 [https://github.com/concoct-rs/concoct](https://github.com/concoct-rs/concoct)

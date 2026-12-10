@@ -512,6 +512,7 @@
 + [https://github.com/victools/jsonschema-generator](https://github.com/victools/jsonschema-generator)
 
 
+* [https://github.com/apache/juneau](https://github.com/apache/juneau)
 * [https://github.com/cliftonlabs/json-simple](https://github.com/cliftonlabs/json-simple)
     * [https://github.com/fangyidong/json-simple](https://github.com/fangyidong/json-simple)
 * [https://github.com/eclipse-ee4j/yasson](https://github.com/eclipse-ee4j/yasson)
