@@ -292,6 +292,7 @@
 * [https://github.com/risacher/sunwait](https://github.com/risacher/sunwait)
 * 文件分页 [https://github.com/gwsw/less](https://github.com/gwsw/less)
 * 文件类型猜测 [https://github.com/file/file](https://github.com/file/file)
+* 文件监听 [https://github.com/eradman/entr](https://github.com/eradman/entr)
 * FFI [https://dyncall.org](https://dyncall.org)
 * [https://sourceforge.net/projects/swig](https://sourceforge.net/projects/swig)
     * [https://github.com/swig](https://github.com/swig)

@@ -401,6 +401,7 @@
 * 多点触控 [https://github.com/DeviceFarmer/minitouch](https://github.com/DeviceFarmer/minitouch)
 * [https://github.com/MaaAssistantArknights/MaaTouch](https://github.com/MaaAssistantArknights/MaaTouch)
 * 密码存储 [https://github.com/android-password-store](https://github.com/android-password-store)
+* [https://github.com/Monica-Pass/Monica](https://github.com/Monica-Pass/Monica)
 * 地图 [https://github.com/organicmaps/organicmaps](https://github.com/organicmaps/organicmaps)
 * [https://github.com/comaps/comaps](https://github.com/comaps/comaps)
 * Tars协议 [https://github.com/xiaoyaocz/dart_tars_protocol](https://github.com/xiaoyaocz/dart_tars_protocol)

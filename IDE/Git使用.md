@@ -180,6 +180,7 @@
 * 仓库信息生成静态页面 [https://github.com/antonmedv/gitmal](https://github.com/antonmedv/gitmal)
 * [https://github.com/littledivy/dgit](https://github.com/littledivy/dgit)
 * 远程同步到远程 [https://github.com/entireio/git-sync](https://github.com/entireio/git-sync)
+* 多仓库管理 [https://github.com/gitkb/meta](https://github.com/gitkb/meta)
 
 
 

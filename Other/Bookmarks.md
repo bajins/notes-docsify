@@ -23,7 +23,6 @@
 - [https://github.com/zijie0/HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization)
 - HackerNews每日AI摘要 [https://www.supertechfans.com/cn](https://www.supertechfans.com/cn)
 - WiFi卡片 [https://github.com/bndw/wifi-card](https://github.com/bndw/wifi-card)
-- 开发工具 [https://github.com/corentinth/it-tools](https://github.com/corentinth/it-tools)
 - 在线工具 [https://github.com/malaohu/online-web-tools](https://github.com/malaohu/online-web-tools)
 - 链接管理 [https://github.com/naelxd/lnkr](https://github.com/naelxd/lnkr)
 - 灵感站点 [https://github.com/zhaoolee/ins](https://github.com/zhaoolee/ins)

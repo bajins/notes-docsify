@@ -38,6 +38,7 @@
 * [https://github.com/pycco-docs/pycco](https://github.com/pycco-docs/pycco)
 * [https://github.com/Python-Markdown/markdown](https://github.com/Python-Markdown/markdown)
 * [https://github.com/jgm/pandoc](https://github.com/jgm/pandoc)
+    * [https://github.com/weavon/weavon](https://github.com/weavon/weavon)
 * [https://github.com/Awes0meM4n/Awes0meM4n.github.io](https://github.com/Awes0meM4n/Awes0meM4n.github.io)
 * LaTex [https://github.com/SakuraMathcraft/LaTeXSnipper](https://github.com/SakuraMathcraft/LaTeXSnipper)
 
@@ -591,6 +592,7 @@ string &operator+(const string& A,const string& B) //cpp
     $e=(New-Object -ComObject WScript.Shell).CreateShortcut("$env:APPDATA\Microsoft\Windows\Start Menu\Programs\vnote.lnk").TargetPath; if(Test-Path $e){$c=[Microsoft.Win32.Registry]::CurrentUser; $c.CreateSubKey("Software\Classes\VNote.Markdown\shell\open\command").SetValue("",'"'+$e+'" "%1"'); $c.CreateSubKey("Software\Classes\VNote.Markdown\DefaultIcon").SetValue("",'"'+$e+'",0'); foreach($x in "md","mkd","rmd","markdown"){$c.CreateSubKey("Software\Classes\.$x").SetValue("","VNote.Markdown")}; try{Add-Type -MemberDefinition '[DllImport("shell32.dll")]public static extern void SHChangeNotify(int w,uint f,System.IntPtr a,System.IntPtr b);' -Name SN -Namespace W; [W.SN]::SHChangeNotify(0x08000000,0,[IntPtr]::Zero,[IntPtr]::Zero)}catch{}; "VNote 关联已更新 -> $e"}else{"vnote.lnk 指向的路径不存在: $e（请先把快捷方式指向新版本）"}
     ```
 * [https://github.com/yakoye/Shazao-markdown](https://github.com/yakoye/Shazao-markdown)
+* [https://github.com/markverse-app/markverse](https://github.com/markverse-app/markverse)
 * ~~[https://github.com/typora](https://github.com/typora)~~
     * [https://www.typora.io/releases/all](https://www.typora.io/releases/all)
         * [https://typoraio.cn/releases/all](https://typoraio.cn/releases/all)

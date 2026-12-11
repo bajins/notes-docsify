@@ -92,6 +92,7 @@
 - 复制 [https://gitee.com/dromara/dbswitch](https://gitee.com/dromara/dbswitch)
     - [https://github.com/Henryhuang0411/mydbswitch](https://github.com/Henryhuang0411/mydbswitch)
 - [https://github.com/osalvador/ReplicaDB](https://github.com/osalvador/ReplicaDB)
+- [https://github.com/wal-g/wal-g](https://github.com/wal-g/wal-g)
 - 同步数据 [https://github.com/86dbs/dbsyncer](https://github.com/86dbs/dbsyncer)
 - [https://github.com/JumpMind/symmetric-ds](https://github.com/JumpMind/symmetric-ds)
     - [https://sourceforge.net/projects/symmetricds](https://sourceforge.net/projects/symmetricds)
