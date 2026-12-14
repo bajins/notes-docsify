@@ -421,7 +421,6 @@
 * 编译器 [https://github.com/eatonphil/ulisp](https://github.com/eatonphil/ulisp)
 * 编译器生成器 [https://github.com/jzimmerman/langcc](https://github.com/jzimmerman/langcc)
 * 词法分析 [https://github.com/wgrape/lexer](https://github.com/wgrape/lexer)
-* WASM编译器 [https://github.com/thomscoder/luna](https://github.com/thomscoder/luna)
 * 自制语言 [https://github.com/karminski/write-a-programming-language-in-450-lines](https://github.com/karminski/write-a-programming-language-in-450-lines)
 * 语言解析器 [https://github.com/xnacly/sophia](https://github.com/xnacly/sophia)
 * 编译原理 [https://github.com/niutrans/compiler-note](https://github.com/niutrans/compiler-note)

@@ -1582,6 +1582,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * 任务栏透明 [https://github.com/translucenttb/translucenttb](https://github.com/translucenttb/translucenttb)
 * 任务管理器 [https://github.com/Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 * [https://github.com/dofastted/rtm](https://github.com/dofastted/rtm)
+* [https://github.com/XingLingQAQ/Velt](https://github.com/XingLingQAQ/Velt)
 * 任务监控 [https://github.com/gsass1/NTop](https://github.com/gsass1/NTop)
 * [http://openark.blackint3.com:88](http://openark.blackint3.com:88)
 * 计划任务 [https://github.com/ame-yu/wincron](https://github.com/ame-yu/wincron)

@@ -331,6 +331,7 @@
 + 下载文件 [https://github.com/download-maven-plugin/download-maven-plugin](https://github.com/download-maven-plugin/download-maven-plugin)
 + [https://github.com/eirslett/frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin)
 + [https://github.com/mojohaus/license-maven-plugin](https://github.com/mojohaus/license-maven-plugin)
++ 依赖图生成 [https://github.com/ferstl/depgraph-maven-plugin](https://github.com/ferstl/depgraph-maven-plugin)
 
 
 - [开源的一小步----开源类库传至Maven中央仓库](https://www.cnblogs.com/shook/p/14415856.html)
