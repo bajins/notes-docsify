@@ -454,5 +454,6 @@
 - 股票应用 [https://github.com/Open-Dev-Society/OpenStock](https://github.com/Open-Dev-Society/OpenStock)
 - AI盯盘助手 [https://github.com/TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch)
 - [https://github.com/hugo2046/QuantsPlaybook](https://github.com/hugo2046/QuantsPlaybook)
+- 基金会模型 [https://github.com/shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)
 - 巴菲特书信 [https://buffett-letters-eir.pages.dev](https://buffett-letters-eir.pages.dev)
 - 美股编年史 [https://historyofmarket.com](https://historyofmarket.com)

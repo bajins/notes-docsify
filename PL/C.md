@@ -17,6 +17,7 @@
 * C语言手册 [https://github.com/VernonGrant/gnu-c-language-manual](https://github.com/VernonGrant/gnu-c-language-manual)
 * [https://github.com/getiot/linux-c-functions](https://github.com/getiot/linux-c-functions)
 * [https://stefansf.de/c-quiz](https://stefansf.de/c-quiz)
+* [嵌入式软件 C语言编码规范](https://www.ndls.org.cn/standard/detail/1da225fb2194683be84dfb3dd7f8ee6f)
 
 
 - [C语言内存泄露很严重，如何应对？](https://blog.csdn.net/devcloud/article/details/108335912)

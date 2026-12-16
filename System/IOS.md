@@ -89,6 +89,7 @@
 - [https://github.com/ish-app/ish](https://github.com/ish-app/ish)
 - [https://github.com/holzschu/a-shell](https://github.com/holzschu/a-shell)
 - 操作远程Windows [https://github.com/PaddyDu/WinInMac](https://github.com/PaddyDu/WinInMac)
+- Windows和Mac共享网络硬件 [https://github.com/oinkvm/oink](https://github.com/oinkvm/oink)
 - 电脑管理Iphone [https://github.com/iDescriptor/iDescriptor](https://github.com/iDescriptor/iDescriptor)
 - NTFS磁盘读写 [https://github.com/hoochanlon/Free-NTFS-for-Mac](https://github.com/hoochanlon/Free-NTFS-for-Mac)
 - [https://github.com/ixiehao/ezNTFS](https://github.com/ixiehao/ezNTFS)

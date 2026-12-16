@@ -197,7 +197,6 @@
 * [https://github.com/itwanger/toBeBetterJavaer](https://github.com/itwanger/toBeBetterJavaer)
 * [https://github.com/vgrazi/JavaConcurrentAnimatedReboot](https://github.com/vgrazi/JavaConcurrentAnimatedReboot)
 * [https://space.bilibili.com/435498550](https://space.bilibili.com/435498550)
-* FFI教程 [https://github.com/carldea/panama4newbies](https://github.com/carldea/panama4newbies)
 * JDK指南 [https://github.com/awsdocs/amazon-corretto-11-user-guide](https://github.com/awsdocs/amazon-corretto-11-user-guide)
 * JDK源码 [https://github.com/parttimenerd/jdk/tree/parttimenerd_asgct2](https://github.com/parttimenerd/jdk/tree/parttimenerd_asgct2)
 * Java教程 [https://github.com/cunyu1943/javapark](https://github.com/cunyu1943/javapark)

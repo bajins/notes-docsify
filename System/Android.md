@@ -734,6 +734,7 @@
 * 贴纸应用 [https://github.com/fengyiqicoder/onestickerrelease](https://github.com/fengyiqicoder/onestickerrelease)
 * 自由窗口 [https://github.com/sunshine0523/mi-freeform](https://github.com/sunshine0523/mi-freeform)
 * 手机投屏 [https://github.com/barry-ran/qtscrcpy](https://github.com/barry-ran/qtscrcpy)
+* 电脑管理手机 [https://github.com/thtbee/nectarlink](https://github.com/thtbee/nectarlink)
 * 音频转发 [https://github.com/rom1v/sndcpy](https://github.com/rom1v/sndcpy)
 * 图片工具 [https://github.com/t8rin/imagetoolbox](https://github.com/t8rin/imagetoolbox)
 * 短信转发 [https://github.com/jinweijie/notify-me](https://github.com/jinweijie/notify-me)
@@ -750,7 +751,6 @@
 * [https://github.com/rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner)
 * 下载管理器 [https://www.apps2sd.info/idmp/changelog.html](https://www.apps2sd.info/idmp/changelog.html)
 * 三方酷安 [https://github.com/TG-Twilight/c001apk](https://github.com/TG-Twilight/c001apk)
-* 电脑管理手机 [https://github.com/thtbee/nectarlink](https://github.com/thtbee/nectarlink)
 
 
 
