@@ -48,6 +48,7 @@
             * ~~[https://gitee.com/lc_monster/rapid-ocr-java](https://gitee.com/lc_monster/rapid-ocr-java)~~
         * [https://github.com/byrizki/rusto-rs](https://github.com/byrizki/rusto-rs)
         * [https://github.com/hzkitty/RapidOCR4j](https://github.com/hzkitty/RapidOCR4j)
+    * [https://github.com/kamilkrzywanski/tessernot](https://github.com/kamilkrzywanski/tessernot)
     * [https://github.com/GreatV/oar-ocr](https://github.com/GreatV/oar-ocr)
         * ONNX运行时 [https://github.com/pykeio/ort](https://github.com/pykeio/ort)
     * [https://github.com/zibo-chen/rust-paddle-ocr](https://github.com/zibo-chen/rust-paddle-ocr)

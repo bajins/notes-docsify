@@ -59,7 +59,6 @@
 - CS自救指南 [https://github.com/AndyBRoswell/cs-first-aid](https://github.com/AndyBRoswell/cs-first-aid)
 
 
-
 + [https://en.wikipedia.org/wiki/History_of_programming_languages](https://en.wikipedia.org/wiki/History_of_programming_languages)
     + [七十年编程语言发展漫谈](https://mp.weixin.qq.com/s/4MD4b673b1kkBGhYINSoNQ)
 + [https://github.com/MunGell/awesome-for-beginners](https://github.com/MunGell/awesome-for-beginners)
@@ -78,6 +77,7 @@
 + 了解延迟时间 [https://github.com/colin-scott/interactive_latencies](https://github.com/colin-scott/interactive_latencies)
 + 游戏开发技术图谱 [https://github.com/gonglei007/GameDevMind](https://github.com/gonglei007/GameDevMind)
 + WEB框架基准测试 [https://github.com/TechEmpower/FrameworkBenchmarks](https://github.com/TechEmpower/FrameworkBenchmarks)
+    + [停止运营的 TechEmpower Framework Benchmarks：Web框架性能测试的终结](https://sdzjoy.github.io/hn-daily-picks/articles/2026-03-24-sunsetting-the-techempower-framework-benchmarks.html)
 + [https://github.com/the-benchmarker/web-frameworks](https://github.com/the-benchmarker/web-frameworks)
 + 10亿行性能测试 [https://github.com/gunnarmorling/1brc](https://github.com/gunnarmorling/1brc)
 + [https://github.com/lehuyduc/1brc-simd](https://github.com/lehuyduc/1brc-simd)
@@ -200,7 +200,6 @@
 - 独立开发者 [https://github.com/naxiaoduo](https://github.com/naxiaoduo)
 
 
-
 **基金会**
 
 * [https://www.linuxfoundation.org/projects](https://www.linuxfoundation.org/projects)
@@ -262,12 +261,9 @@
 
 
 
-
-
 ## 工具套件
 
 + API文档 [https://github.com/freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs)
-
 
 
 * 调试器 [https://github.com/cs01/gdbgui](https://github.com/cs01/gdbgui)

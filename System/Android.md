@@ -420,6 +420,7 @@
 * Android组件 [https://github.com/material-components/material-components-android](https://github.com/material-components/material-components-android)
 * Android资源 [https://github.com/aritraroy/ultimateandroidreference](https://github.com/aritraroy/ultimateandroidreference)
 * 二维码 [https://github.com/bingoogolapple/bgaqrcode-android](https://github.com/bingoogolapple/bgaqrcode-android)
+* [https://github.com/letsopen/ProScan](https://github.com/letsopen/ProScan)
 * 分页指示器 [https://github.com/hackware1993/magicindicator](https://github.com/hackware1993/magicindicator)
 * GIF加载 [https://github.com/koral--/android-gif-drawable](https://github.com/koral--/android-gif-drawable)
 * AR增强现实 [https://developers.google.com/ar/develop/java/enable-arcore#dependencies](https://developers.google.com/ar/develop/java/enable-arcore#dependencies)

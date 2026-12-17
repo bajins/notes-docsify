@@ -312,8 +312,6 @@
     * [https://github.com/phnx47/dapper-repositories](https://github.com/phnx47/dapper-repositories)
 * [https://github.com/fluentmigrator/fluentmigrator](https://github.com/fluentmigrator/fluentmigrator)
 * [https://github.com/DotNetNext/SqlSugar](https://github.com/DotNetNext/SqlSugar)
-* 二维码 [https://github.com/micjahn/ZXing.Net](https://github.com/micjahn/ZXing.Net)
-* [https://github.com/codebude/QRCoder](https://github.com/codebude/QRCoder)
 * 捕获数据包 [https://github.com/dotpcap](https://github.com/dotpcap)
 * 软件更新 [https://github.com/NetSparkleUpdater/NetSparkle](https://github.com/NetSparkleUpdater/NetSparkle)
 * 图片处理 [https://github.com/imazen](https://github.com/imazen)

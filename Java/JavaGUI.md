@@ -11,6 +11,7 @@
     + [https://github.com/griffon-plugins](https://github.com/griffon-plugins)
 + [https://github.com/basilisk-fw/basilisk](https://github.com/basilisk-fw/basilisk)
 + [https://github.com/bobbylight/RSyntaxTextArea](https://github.com/bobbylight/RSyntaxTextArea)
++ [https://github.com/kamilkrzywanski/swingx](https://github.com/kamilkrzywanski/swingx)
 
 
 * [GUI 设计和 UI 设计有什么区别？](https://www.zhihu.com/question/20366692)

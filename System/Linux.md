@@ -892,7 +892,6 @@ rsync -avP -r -v --exclude sourcedir/notinclude /home/work/sourcedir work@www.my
 * CPU性能分析 [https://weedge.github.io/perf-book-cn/zh](https://weedge.github.io/perf-book-cn/zh)
 * 火焰图查看 [https://github.com/laixintao/flameshow](https://github.com/laixintao/flameshow)
 * HTTP压测 [https://github.com/codesenberg/bombardier](https://github.com/codesenberg/bombardier)
-* 框架性能 [https://github.com/techempower/frameworkbenchmarks](https://github.com/techempower/frameworkbenchmarks)
 * 浏览器基准 [https://github.com/webkit/speedometer](https://github.com/webkit/speedometer)
 * 性能分析 [https://github.com/pyroscope-io/pyroscope](https://github.com/pyroscope-io/pyroscope)
 * 性能分析 [https://github.com/mapbox/flamebearer](https://github.com/mapbox/flamebearer)
