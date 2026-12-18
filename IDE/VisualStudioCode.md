@@ -23,6 +23,7 @@
 * [https://github.com/flathub/com.vscodium.codium](https://github.com/flathub/com.vscodium.codium)
     * [https://vscodium.com](https://vscodium.com)
 * [https://github.com/ki-editor/ki-editor](https://github.com/ki-editor/ki-editor)
+* [https://github.com/rokartur/rscode](https://github.com/rokartur/rscode)
 * 元素定位源代码 [https://github.com/zh-lx/code-inspector](https://github.com/zh-lx/code-inspector)
 * 精简配置 [https://github.com/xiaolai/mcode](https://github.com/xiaolai/mcode)
 * 在线IDE [https://github.com/gitpod-io/openvscode-server](https://github.com/gitpod-io/openvscode-server)

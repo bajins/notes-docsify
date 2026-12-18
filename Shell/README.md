@@ -533,6 +533,7 @@ ssh -L 3458:localhost:3458 root@你的服务器IP
 * [https://github.com/Gaurav-Gosain/tuios](https://github.com/Gaurav-Gosain/tuios)
 * [https://github.com/zellij-org/zellij](https://github.com/zellij-org/zellij)
 * [https://github.com/felixse/FluentTerminal](https://github.com/felixse/FluentTerminal)
+* [https://github.com/Lyra-Language/termina](https://github.com/Lyra-Language/termina)
 * [https://github.com/Maximus5/ConEmu](https://github.com/Maximus5/ConEmu)
 * [https://github.com/alacritty/alacritty](https://github.com/alacritty/alacritty)
 * [https://github.com/Eugeny/terminus](https://github.com/Eugeny/terminus)

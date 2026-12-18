@@ -132,6 +132,7 @@
 
 ## IDE
 
+- [https://github.com/Zaneris/passenger](https://github.com/Zaneris/passenger)
 - [https://github.com/OmniSharp](https://github.com/OmniSharp)
 - [https://github.com/Samsung/netcoredbg](https://github.com/Samsung/netcoredbg)
 - [https://learn.microsoft.com/zh-cn/sysinternals](https://learn.microsoft.com/zh-cn/sysinternals)

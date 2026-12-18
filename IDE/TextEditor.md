@@ -93,14 +93,14 @@
 * [https://www.everedit.cn](https://www.everedit.cn)
 * [https://www.editplus.com](https://www.editplus.com)
 * 代码编辑器 [https://github.com/lapce/lapce](https://github.com/lapce/lapce)
+* [https://github.com/zed-industries/zed](https://github.com/zed-industries/zed)
+    * [https://zed.dev](https://zed.dev)
 * 终端编辑器 [https://github.com/adsr/mle](https://github.com/adsr/mle)
 * Lisp编辑器 [https://github.com/lem-project/lem](https://github.com/lem-project/lem)
 * 文本编辑器 [https://github.com/pulsar-edit/pulsar](https://github.com/pulsar-edit/pulsar)
-* 代码编辑器 [https://github.com/zed-industries/zed](https://github.com/zed-industries/zed)
-    * [https://zed.dev](https://zed.dev)
+* [https://www.ultraedit.com](https://www.ultraedit.com)
+* [https://github.com/stefankueng/bowpad](https://github.com/stefankueng/bowpad)
 * 极简编辑器 [https://github.com/PlummersSoftwareLLC/TinyRetroPad](https://github.com/PlummersSoftwareLLC/TinyRetroPad)
-* 文本编辑器 [https://www.ultraedit.com](https://www.ultraedit.com)
-* 文本编辑器 [https://github.com/stefankueng/bowpad](https://github.com/stefankueng/bowpad)
 
 
 

@@ -752,6 +752,7 @@
 * [https://github.com/rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner)
 * 下载管理器 [https://www.apps2sd.info/idmp/changelog.html](https://www.apps2sd.info/idmp/changelog.html)
 * 三方酷安 [https://github.com/TG-Twilight/c001apk](https://github.com/TG-Twilight/c001apk)
+* 小米手环数据 [https://github.com/chiehmin/miband-pulse](https://github.com/chiehmin/miband-pulse)
 
 
 
