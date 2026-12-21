@@ -247,6 +247,7 @@
 * FDM [http://www.freedownloadmanager.org](http://www.freedownloadmanager.org/download.htm)
 * [https://github.com/subhra74/xdm](https://github.com/subhra74/xdm)
 * [https://github.com/hugetiny/negibox](https://github.com/hugetiny/negibox)
+* [https://github.com/tcottrill/skein-downloader](https://github.com/tcottrill/skein-downloader)
 * Motrix [https://github.com/AnInsomniacy/motrix-next](https://github.com/AnInsomniacy/motrix-next)
     * [https://github.com/agalwood/Motrix](https://github.com/agalwood/Motrix)
 * [https://github.com/surge-downloader/Surge](https://github.com/surge-downloader/Surge)
@@ -274,7 +275,7 @@
 * [http://lightzhan.xyz/index.php/qdown](http://lightzhan.xyz/index.php/qdown)
 * GUI [https://github.com/Xmader/aria-ng-gui](https://github.com/Xmader/aria-ng-gui)
 * [https://github.com/Xmader/aria-ng-gui-android](https://github.com/Xmader/aria-ng-gui-android)
-
+* FTP [https://github.com/Havoc7891/havRemote](https://github.com/Havoc7891/havRemote)
 
 
 
@@ -1619,6 +1620,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * 共享键鼠和剪贴板给安卓 [https://github.com/BHznJNs/InputShare](https://github.com/BHznJNs/InputShare)
 * 共享USB [https://github.com/dorssel/usbipd-win](https://github.com/dorssel/usbipd-win)
 * CAD [https://github.com/leozide/leocad](https://github.com/leozide/leocad)
+* 电子设计自动化（EDA） [https://github.com/KiCad/kicad-source-mirror](https://github.com/KiCad/kicad-source-mirror)
 * 数据可视化 [https://labplot.org](https://labplot.org)
 * 输入法 [https://github.com/rime](https://github.com/rime)
     * [https://github.com/oodzchen/rime-desktop](https://github.com/oodzchen/rime-desktop)

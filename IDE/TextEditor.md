@@ -95,6 +95,7 @@
 * 代码编辑器 [https://github.com/lapce/lapce](https://github.com/lapce/lapce)
 * [https://github.com/zed-industries/zed](https://github.com/zed-industries/zed)
     * [https://zed.dev](https://zed.dev)
+* [https://github.com/apozinn/kraftaEditor](https://github.com/apozinn/kraftaEditor)
 * 终端编辑器 [https://github.com/adsr/mle](https://github.com/adsr/mle)
 * Lisp编辑器 [https://github.com/lem-project/lem](https://github.com/lem-project/lem)
 * 文本编辑器 [https://github.com/pulsar-edit/pulsar](https://github.com/pulsar-edit/pulsar)

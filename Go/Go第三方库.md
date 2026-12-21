@@ -182,6 +182,7 @@
     * [https://github.com/kone-net/go-chat](https://github.com/kone-net/go-chat)
 * [https://github.com/gobwas/ws](https://github.com/gobwas/ws)
     * [性能优化实战：百万级WebSockets和Go语言](https://segmentfault.com/a/1190000011162605)
+* [https://github.com/centrifugal/centrifugo](https://github.com/centrifugal/centrifugo)
 * 微服务 [https://github.com/cloudwego/kitex](https://github.com/cloudwego/kitex)
     * [https://github.com/volo-rs](https://github.com/volo-rs)
     * [https://github.com/hertz-contrib](https://github.com/hertz-contrib)

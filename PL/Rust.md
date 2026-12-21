@@ -28,7 +28,6 @@
 + [https://github.com/rust-lang-cn](https://github.com/rust-lang-cn)
 + [https://github.com/rust-lang-nursery](https://github.com/rust-lang-nursery)
     + [https://rust-lang-nursery.github.io/rust-cookbook](https://rust-lang-nursery.github.io/rust-cookbook)
-+ [https://github.com/rust-embedded](https://github.com/rust-embedded)
 + [https://github.com/integer32llc](https://github.com/integer32llc)
     + [https://gitlab.com/integer32llc](https://gitlab.com/integer32llc)
     + [https://play.rust-lang.org](https://play.rust-lang.org)
@@ -546,7 +545,8 @@ check-revoke = false
 - [https://github.com/berkowski/tokio-serial](https://github.com/berkowski/tokio-serial)
 - JSON [https://github.com/jmespath/jmespath.rs](https://github.com/jmespath/jmespath.rs)
 - 轻量级单内核 [https://github.com/hermitcore/rusty-hermit](https://github.com/hermitcore/rusty-hermit)
-- 分布式数据流 [https://github.com/infinyon/fluvio](https://github.com/infinyon/fluvio)
+- 分布式 [https://github.com/hydro-project](https://github.com/hydro-project)
+- [https://github.com/infinyon/fluvio](https://github.com/infinyon/fluvio)
 - 验证代码安全 [https://github.com/spectralops](https://github.com/spectralops)
 - GraphQL [https://github.com/grafbase](https://github.com/grafbase)
 - 测试 [https://github.com/LukasKalbertodt/libtest-mimic](https://github.com/LukasKalbertodt/libtest-mimic)
@@ -682,7 +682,6 @@ check-revoke = false
 - 上下文泛型 [https://github.com/contextgeneric/cgp](https://github.com/contextgeneric/cgp)
 - 编译器 [https://github.com/0xtlt/forge](https://github.com/0xtlt/forge)
 - 网络管理 [https://github.com/zibebe/networkmanager-rs](https://github.com/zibebe/networkmanager-rs)
-
 
 
 * [https://github.com/rusthub-org](https://github.com/rusthub-org)

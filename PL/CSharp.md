@@ -266,6 +266,7 @@
     * [https://github.com/ServiceStackV3](https://github.com/ServiceStackV3)
 * [https://github.com/fullstackhero/dotnet-starter-kit](https://github.com/fullstackhero/dotnet-starter-kit)
 * [https://github.com/CoreWCF/CoreWCF](https://github.com/CoreWCF/CoreWCF)
+* WebSocket [https://github.com/SignalR/SignalR](https://github.com/SignalR/SignalR)
 * 微服务 [https://github.com/AlphaYu/Adnc](https://github.com/AlphaYu/Adnc)
 * [https://github.com/dotnet-architecture/eShopOnDapr](https://github.com/dotnet-architecture/eShopOnDapr)
 * WPF控件 [https://github.com/topics/wpf-ui](https://github.com/topics/wpf-ui)

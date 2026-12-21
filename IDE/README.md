@@ -306,7 +306,6 @@
 
 - [https://github.com/WebIDEorg/WebIDE-OS](https://github.com/WebIDEorg/WebIDE-OS)
 - [https://github.com/os-js](https://github.com/os-js)
-- 在线Notebook [https://github.com/googlecolab/colabtools](https://github.com/googlecolab/colabtools)
 - 在线运行 [https://github.com/jlkiri/typerust](https://github.com/jlkiri/typerust)
 - 在线IDE [https://github.com/stackblitz/core](https://github.com/stackblitz/core)
 - 在线Vim [https://github.com/programmerhat/vim-online-editor](https://github.com/programmerhat/vim-online-editor)
@@ -376,6 +375,7 @@
 + [https://github.com/vicanso/cyberapi](https://github.com/vicanso/cyberapi)
 + [https://github.com/finch-xu/GetCat](https://github.com/finch-xu/GetCat)
 + [https://github.com/lakernote/EasyPostman](https://github.com/lakernote/EasyPostman)
++ [https://github.com/greiser/watt](https://github.com/greiser/watt)
 + [https://github.com/847850277/postman-gpui](https://github.com/847850277/postman-gpui)
 + [https://github.com/gregor-tokarev/request-eagle](https://github.com/gregor-tokarev/request-eagle)
 + [https://github.com/crizant/probe](https://github.com/crizant/probe)
@@ -788,6 +788,7 @@ F:\workspace\DBeaverData
 * [https://www.thebrain.com](https://www.thebrain.com)
 * [https://www.matchware.com/mind-mapping-software](https://www.matchware.com/mind-mapping-software)
 * 大纲工具 [https://github.com/onepointal/onepoint](https://github.com/onepointal/onepoint)
+* [https://github.com/aardappel/treesheets](https://github.com/aardappel/treesheets)
 
 
 **本地客户端**
