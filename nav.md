@@ -2,6 +2,16 @@
 
   * [AGENTS](/AGENTS.md)
 
+* [AI](/AI/README.md)
+
+  * [SKILL图谱MCP](/AI/SKILL图谱MCP.md)
+
+  * [人工智能体](/AI/人工智能体.md)
+
+  * [图像影音生成](/AI/图像影音生成.md)
+
+  * [图文识别OCR](/AI/图文识别OCR.md)
+
 * [DBS](/DBS/README.md)
 
   * [MySQL](/DBS/MySQL.md)
@@ -110,15 +120,7 @@
 
   * [交互协议](/PL/交互协议.md)
 
-  * [人工智能](/PL/人工智能.md)
-
-  * [人工智能体](/PL/人工智能体.md)
-
   * [加密认证](/PL/加密认证.md)
-
-  * [图像影音生成](/PL/图像影音生成.md)
-
-  * [图文识别OCR](/PL/图文识别OCR.md)
 
   * [技术概念](/PL/技术概念.md)
 

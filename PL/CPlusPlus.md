@@ -109,6 +109,7 @@
 + [https://github.com/kdab](https://github.com/kdab)
 + [https://github.com/jamboree](https://github.com/jamboree)
 + [https://github.com/ThePhD](https://github.com/ThePhD)
++ [https://github.com/nefarius](https://github.com/nefarius)
 
 
 * 标准库 [https://github.com/boostorg](https://github.com/boostorg)
