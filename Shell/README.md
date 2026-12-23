@@ -539,6 +539,7 @@ ssh -L 3458:localhost:3458 root@你的服务器IP
 * [https://github.com/Eugeny/terminus](https://github.com/Eugeny/terminus)
 * [https://github.com/Eugeny/tabby](https://github.com/Eugeny/tabby)
 * [https://github.com/vercel/hyper](https://github.com/vercel/hyper)
+* [https://github.com/stencil-hq/tern](https://github.com/stencil-hq/tern)
 * [https://github.com/warpdotdev/Warp](https://github.com/warpdotdev/Warp)
 * [https://github.com/Kuddev/pebrel](https://github.com/Kuddev/pebrel)
 * PuTTY [https://www.chiark.greenend.org.uk/~sgtatham/putty](https://www.chiark.greenend.org.uk/~sgtatham/putty)

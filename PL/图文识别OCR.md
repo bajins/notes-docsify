@@ -1,5 +1,10 @@
 # OCR
 
+[[toc]]
+
+
+## Flag
+
 + [https://github.com/topics/ocr](https://github.com/topics/ocr)
 + [https://github.com/topics/ocr-recognition](https://github.com/topics/ocr-recognition)
 + [https://github.com/topics/scene-text-recognition](https://github.com/topics/scene-text-recognition)
@@ -304,33 +309,8 @@
 * [https://github.com/AndsGo/reverse_image_search](https://github.com/AndsGo/reverse_image_search)
 * [https://github.com/luosimi/Local_Similar_Image_Search_kll](https://github.com/luosimi/Local_Similar_Image_Search_kll)
 * 土地覆盖分类 [https://github.com/bao18/open_earth_map](https://github.com/bao18/open_earth_map)
-* 图像增强 [https://github.com/albumentations-team/albumentations](https://github.com/albumentations-team/albumentations)
-* 人脸修复 [https://github.com/sczhou/codeformer](https://github.com/sczhou/codeformer)
-* 图像替换 [https://github.com/aigcdesigngroup/replaceanything](https://github.com/aigcdesigngroup/replaceanything)
-* 照片上色 [https://deepai.org/machine-learning-model/colorizer](https://deepai.org/machine-learning-model/colorizer)
 * 图像分类 [https://github.com/bumble-tech/private-detector](https://github.com/bumble-tech/private-detector)
-* 去除水印 [https://github.com/zuruoke/watermark-removal](https://github.com/zuruoke/watermark-removal)
-* 图像分割 [https://github.com/paddlepaddle/paddleseg/tree/release/2.5/matting](https://github.com/paddlepaddle/paddleseg/tree/release/2.5/matting)
-* 图像增强 [https://github.com/djdefrag/qualityscaler](https://github.com/djdefrag/qualityscaler)
-* 图像相似 [https://segmentfault.com/a/1190000038308093](https://segmentfault.com/a/1190000038308093)
-* AI去物体 [https://objectremover.com](https://objectremover.com)
-* 图像分割 [https://github.com/casia-iva-lab/fastsam](https://github.com/casia-iva-lab/fastsam)
-* 证件照生成 [https://github.com/zeyi-lin/hivisionidphotos](https://github.com/zeyi-lin/hivisionidphotos)
-* 证件照处理 [https://github.com/aoguai/liying](https://github.com/aoguai/liying)
-* 图像生成 [https://github.com/ali-vilab/ace](https://github.com/ali-vilab/ace)
-* AI换脸 [https://github.com/idootop/magicmirror](https://github.com/idootop/magicmirror)
-* 视频生成 [https://github.com/modelscope/diffsynth-studio](https://github.com/modelscope/diffsynth-studio)
-* 虚拟试衣 [https://github.com/yisol/idm-vton](https://github.com/yisol/idm-vton)
-* 头像贴纸 [https://github.com/fofr/cog-face-to-sticker](https://github.com/fofr/cog-face-to-sticker)
-* 图像生成 [https://github.com/hvision-nku/storydiffusion](https://github.com/hvision-nku/storydiffusion)
-* 图片修复 [https://github.com/lxfater/inpaint-web/tree/main](https://github.com/lxfater/inpaint-web/tree/main)
-* 语音生图 [https://github.com/zeke/livestory](https://github.com/zeke/livestory)
-* 视频生成 [https://github.com/pku-yuangroup/open-sora-plan](https://github.com/pku-yuangroup/open-sora-plan)
-* 图像控制 [https://github.com/mikubill/sd-webui-controlnet](https://github.com/mikubill/sd-webui-controlnet)
-* 视频生成 [https://github.com/aifsh/comfyui-mimicmotion](https://github.com/aifsh/comfyui-mimicmotion)
-* 视频翻译 [https://github.com/sutro-planet/easyvideotrans-service](https://github.com/sutro-planet/easyvideotrans-service)
 * 遥感GIS分析 [https://github.com/ruiduobao](https://github.com/ruiduobao)
-* 背景抠除 [https://github.com/janily/background-erase](https://github.com/janily/background-erase)
 
 
 **特征匹配（Feature Matching）**
@@ -352,3 +332,4 @@
 * [https://github.com/Ucas-HaoranWei/GOT-OCR2.0](https://github.com/Ucas-HaoranWei/GOT-OCR2.0)
 * [https://github.com/EvolvingLMMs-Lab/lmms-eval](https://github.com/EvolvingLMMs-Lab/lmms-eval)
 * 视频大模型 [https://llama-vid.github.io](https://llama-vid.github.io)
+* 小米OCR [https://github.com/xiaomi-research/Xiaomi-OCR-0](https://github.com/xiaomi-research/Xiaomi-OCR-0)

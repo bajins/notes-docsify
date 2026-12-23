@@ -698,3 +698,5 @@ string &operator+(const string& A,const string& B) //cpp
 * 知识管理 [https://github.com/mdsilo/mdsilo](https://github.com/mdsilo/mdsilo)
 * 知识管理 [https://github.com/vincentdchan/cubytext](https://github.com/vincentdchan/cubytext)
 * 知识管理 [https://github.com/fantasticit/think](https://github.com/fantasticit/think)
+* MarpCLI [https://github.com/marp-team/marp-cli](https://github.com/marp-team/marp-cli)
+* 秋笺编辑器 [https://autumn-one.github.io/autumnmark](https://autumn-one.github.io/autumnmark)

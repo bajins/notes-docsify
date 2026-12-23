@@ -1,5 +1,7 @@
 * [files](/files.md)
 
+  * [AGENTS](/AGENTS.md)
+
 * [DBS](/DBS/README.md)
 
   * [MySQL](/DBS/MySQL.md)
@@ -113,6 +115,8 @@
   * [人工智能体](/PL/人工智能体.md)
 
   * [加密认证](/PL/加密认证.md)
+
+  * [图像影音生成](/PL/图像影音生成.md)
 
   * [图文识别OCR](/PL/图文识别OCR.md)
 

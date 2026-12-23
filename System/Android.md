@@ -138,6 +138,8 @@
 * 蚂蚁森林能量 [https://github.com/SuperMonster003/Ant-Forest](https://github.com/SuperMonster003/Ant-Forest)
 * [https://github.com/kwu130/Alipay](https://github.com/kwu130/Alipay)
 * 钉钉打卡 [https://github.com/rxrw/autojs-dingtalk](https://github.com/rxrw/autojs-dingtalk)
+* 起点脚本 [https://github.com/Ren-Boo/QiDianDuShu](https://github.com/Ren-Boo/QiDianDuShu)
+* 起点广告脚本 [https://github.com/elegantland/Autoxjs-QidianFreeCenter](https://github.com/elegantland/Autoxjs-QidianFreeCenter)
 
 
 
@@ -235,6 +237,7 @@
 + [安卓12解除进程限制的三种方式](https://mp.weixin.qq.com/s/hzOULTBppD70IyOYYfi_qw)
 
 
+* [https://github.com/AndVM-Dev/AndVM](https://github.com/AndVM-Dev/AndVM)
 * 虚拟大师VMOS [http://www.vmos.cn](http://www.vmos.cn)
     * [https://www.coolapk.com/apk/com.vmos.pro](https://www.coolapk.com/apk/com.vmos.pro)
     * [https://github.com/Flytreels/vpro-romedit](https://github.com/Flytreels/vpro-romedit)
@@ -602,6 +605,8 @@
     * [https://sourceforge.net/projects/dns-host-block-android.mirror](https://sourceforge.net/projects/dns-host-block-android.mirror)
 * [https://github.com/celzero/rethink-app](https://github.com/celzero/rethink-app)
 * [https://github.com/SadeghHayeri/GreenTunnel](https://github.com/SadeghHayeri/GreenTunnel)
+* 跳过开屏广告 [https://github.com/guoxicheng](https://github.com/guoxicheng)
+* [https://github.com/rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner)
 * 浏览器 [https://github.com/tuyafeng/Via](https://github.com/tuyafeng/Via)
     * [https://viayoo.com](https://viayoo.com)
 * [https://www.xbext.com](https://www.xbext.com)
@@ -748,8 +753,6 @@
 * 播客阅读 [https://github.com/skyd666/anivu](https://github.com/skyd666/anivu)
 * 2FA认证 [https://github.com/stratumauth/app](https://github.com/stratumauth/app)
 * 图像超分 [https://github.com/tumuyan/realsr-ncnn-android](https://github.com/tumuyan/realsr-ncnn-android)
-* 跳过开屏广告 [https://github.com/guoxicheng](https://github.com/guoxicheng)
-* [https://github.com/rddmwmddr/android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner)
 * 下载管理器 [https://www.apps2sd.info/idmp/changelog.html](https://www.apps2sd.info/idmp/changelog.html)
 * 三方酷安 [https://github.com/TG-Twilight/c001apk](https://github.com/TG-Twilight/c001apk)
 * 小米手环数据 [https://github.com/chiehmin/miband-pulse](https://github.com/chiehmin/miband-pulse)
@@ -898,3 +901,5 @@
 - [https://zhuanlan.zhihu.com/p/2059482717654348198](https://zhuanlan.zhihu.com/p/2059482717654348198)
 - 影视源 [https://pastebin.com/raw/gtbKvnE1](https://pastebin.com/raw/gtbKvnE1)
 - 影视源 [https://pastebin.com/raw/sbPpDm9G](https://pastebin.com/raw/sbPpDm9G)
+- TV清理 [https://github.com/humblemuzzu/dumbtv](https://github.com/humblemuzzu/dumbtv)
+- TV精简 [https://github.com/Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)

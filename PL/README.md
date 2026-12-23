@@ -340,6 +340,7 @@
 * 测试框架 [https://github.com/texttest/texttest](https://github.com/texttest/texttest)
     * [https://sourceforge.net/projects/texttest](https://sourceforge.net/projects/texttest)
 * [https://github.com/approvals](https://github.com/approvals)
+* 性能优化 [https://github.com/EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)
 
 
 

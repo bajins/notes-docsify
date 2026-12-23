@@ -228,6 +228,7 @@
 * [https://github.com/amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager)
 * [https://github.com/persepolisdm/persepolis](https://github.com/persepolisdm/persepolis)
 * [https://github.com/BrisklyDev/brisk](https://github.com/BrisklyDev/brisk)
+* MDM [https://github.com/anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)
 * XDown [https://github.com/xdown-org](https://github.com/xdown-org)
     * [https://xdown.org](https://xdown.org)
     * [https://dl.xdown.org](https://dl.xdown.org)
@@ -387,6 +388,7 @@
 
 ### 云盘网盘
 
+* [https://github.com/tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop
 * [https://github.com/search?q=BaiduPCS](https://github.com/search?q=BaiduPCS)
 * [https://github.com/topics/baiduyun](https://github.com/topics/baiduyun)
 * [https://cloud189.1t.workers.dev/web](https://cloud189.1t.workers.dev/web)
@@ -399,13 +401,6 @@
     * [https://github.com/OpenListApp/OpenListApp](https://github.com/OpenListApp/OpenListApp)
 * 加速 [https://github.com/game1024/OpenSpeedy](https://github.com/game1024/OpenSpeedy)
 * [https://github.com/qaiu/netdisk-fast-download](https://github.com/qaiu/netdisk-fast-download)
-
-
-> 【诚通网盘下载提示】：点击下载后，立马取消（就是点击浏览器左上角的`X`按钮停止访问），然后再次点击下载，可以提速好几倍
-
-* [网赚网盘下载辅助工具](http://www.oceancoder.cn/post/net-disk-download-helper.html)
-
-> 蓝奏云网盘最新地址：`lanzou.com` `lanzoui.com` `lanzoux.com`
 
 
 
@@ -487,6 +482,7 @@
 * [https://github.com/zhongyang219/musicplayer2](https://github.com/zhongyang219/musicplayer2)
 * [https://github.com/losses/rune](https://github.com/losses/rune)
 * 网易云播放 [https://github.com/qier222/yesplaymusic](https://github.com/qier222/yesplaymusic)
+* 酷狗 [https://github.com/MoeKoeMusic/MoeKoeMusic](https://github.com/MoeKoeMusic/MoeKoeMusic)
 
 
 **Potplayer**
@@ -510,6 +506,7 @@
 
 * [https://www.lanzoui.com/b0f1k59qh](https://www.lanzoui.com/b0f1k59qh)
 * [https://jm.wmzhe.com](https://jm.wmzhe.com)
+* UWP播放器 [https://github.com/huynhsontung/Screenbox](https://github.com/huynhsontung/Screenbox)
 
 
 ### 编辑器
@@ -535,6 +532,7 @@
 - [https://github.com/olive-editor/olive](https://github.com/olive-editor/olive)
 - [https://www.capcut.com](https://www.capcut.com)
     - [https://github.com/renezander030/capcut-cli](https://github.com/renezander030/capcut-cli)
+- [https://github.com/jub0t/Concat](https://github.com/jub0t/Concat)
 - [https://github.com/msgbyte/cutia](https://github.com/msgbyte/cutia)
 - [https://www.kuaishou.com/kuaiying](https://www.kuaishou.com/kuaiying)
 - [https://shana.pe.kr/shanaencoder_download](https://shana.pe.kr/shanaencoder_download)
@@ -599,6 +597,7 @@
 - 视频压缩 [https://github.com/Wartybix/Constrict](https://github.com/Wartybix/Constrict)
 - 音频编辑 [https://github.com/pkalogiros/audiomass](https://github.com/pkalogiros/audiomass)
 - 像素动画 [https://github.com/aseprite/aseprite](https://github.com/aseprite/aseprite)
+- 视频编辑器 [https://github.com/editbrain-org/editbrain](https://github.com/editbrain-org/editbrain)
 
 
 ### 录屏
@@ -974,6 +973,7 @@
     ```
 * Office工具 [https://github.com/odysseusyuan/lky_officetools](https://github.com/odysseusyuan/lky_officetools)
 * Office激活 [https://github.com/asdcorp/ohook](https://github.com/asdcorp/ohook)
+* WPSFix [https://wpsfix.com](https://wpsfix.com)
 
 **wps key**
 
@@ -1057,6 +1057,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * [https://github.com/Tyrrrz/LightBulb](https://github.com/Tyrrrz/LightBulb)
 * f.lux [https://justgetflux.com](https://justgetflux.com)
 * [https://github.com/emoacht/Monitorian](https://github.com/emoacht/Monitorian)
+* OLED字修复 [https://github.com/oguz463/OLEDTextFix](https://github.com/oguz463/OLEDTextFix)
 
 
 
@@ -1074,6 +1075,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
     * [https://github.com/itagagaki/DeepL-Selected-Text](https://github.com/itagagaki/DeepL-Selected-Text)
     * K-9邮件 [https://github.com/k9mail](https://github.com/k9mail)
     * [https://github.com/M66B/FairEmail](https://github.com/M66B/FairEmail)
+* [https://github.com/flectar/mail](https://github.com/flectar/mail)
 * [https://github.com/Foundry376/Mailspring](https://github.com/Foundry376/Mailspring)
 * [https://www.foxmail.com](https://www.foxmail.com)
 * [https://mail.163.com/dashi](https://mail.163.com/dashi)
@@ -1141,17 +1143,18 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * [https://www.radmin.com](https://www.radmin.com)
 * [https://github.com/Cool-Coding/remote-desktop-control](https://github.com/Cool-Coding/remote-desktop-control)
 * [https://www.ultraviewer.net](https://www.ultraviewer.net)
+* [https://github.com/wisny101/rdviewer](https://github.com/wisny101/rdviewer)
+* [https://github.com/1remote/premotem](https://github.com/1remote/premotem)
+* [https://github.com/freerdp/freerdp](https://github.com/freerdp/freerdp)
+* [https://github.com/cescobaz/fullcontrolx](https://github.com/cescobaz/fullcontrolx)
+* [https://github.com/1remote/1remote](https://github.com/1remote/1remote)
+* [https://github.com/mirrorx-desktop/mirrorx](https://github.com/mirrorx-desktop/mirrorx)
+* [https://github.com/mremoteng/mremoteng](https://github.com/mremoteng/mremoteng)
+* [https://github.com/LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
 
 
 - ScreenWings 反截屏
-- 远程控制 [https://github.com/wisny101/rdviewer](https://github.com/wisny101/rdviewer)
-- 远程管理 [https://github.com/1remote/premotem](https://github.com/1remote/premotem)
-- 远程桌面 [https://github.com/freerdp/freerdp/wiki/prebuilds](https://github.com/freerdp/freerdp/wiki/prebuilds)
-- 远程桌面 [https://github.com/freerdp/freerdp](https://github.com/freerdp/freerdp)
-- 远程控制 [https://github.com/cescobaz/fullcontrolx](https://github.com/cescobaz/fullcontrolx)
-- 远程桌面 [https://github.com/1remote/1remote](https://github.com/1remote/1remote)
-- 远程桌面 [https://github.com/mirrorx-desktop/mirrorx](https://github.com/mirrorx-desktop/mirrorx)
-- 远程连接 [https://github.com/mremoteng/mremoteng](https://github.com/mremoteng/mremoteng)
+- 投屏工具 [https://github.com/zenvyzenshiro/zenlink](https://github.com/zenvyzenshiro/zenlink)
 - 手机控电脑 [https://github.com/smilexizheng/mobile-pc-control-server](https://github.com/smilexizheng/mobile-pc-control-server)
 
 
@@ -1210,6 +1213,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * [https://github.com/gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)
 * [https://github.com/Koimsurai/Arke](https://github.com/Koimsurai/Arke)
     * [https://sourceforge.net/projects/arke](https://sourceforge.net/projects/arke)
+* [https://github.com/HuhDept/WinRust](https://github.com/HuhDept/WinRust)
 * [https://www.softwareok.com/?seite=Freeware/Q-Dir](https://www.softwareok.com/?seite=Freeware/Q-Dir)
 * [https://www.xyplorer.com](https://www.xyplorer.com)
 * [Windows File Recovery](https://www.microsoft.com/zh-cn/p/windows-file-recovery/9n26s50ln705)
@@ -1267,6 +1271,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * 磁盘占用 [https://grandperspectiv.sourceforge.net](https://grandperspectiv.sourceforge.net)
 * 文件搜索 [https://github.com/Pixel-Master/File-Find](https://github.com/Pixel-Master/File-Find)
 * 备份软件 [https://kopia.io](https://kopia.io)
+* AirDrop [https://github.com/zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop)
 
 
 
@@ -1477,6 +1482,9 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * 风扇控制 [https://github.com/rem0o/fancontrol.releases](https://github.com/rem0o/fancontrol.releases)
 * GPU压测 [https://www.geeks3d.com/furmark](https://www.geeks3d.com/furmark)
 * 鼠标DPI [https://github.com/mgth/littlebigmouse](https://github.com/mgth/littlebigmouse)
+* TMOG [https://tmog.org](https://tmog.org)
+* GPU任务管理 [https://github.com/shanselman/gputaskman](https://github.com/shanselman/gputaskman)
+* 防闪烁调优 [https://github.com/Orbmu2k/NvidiaGsyncTweaks](https://github.com/Orbmu2k/NvidiaGsyncTweaks)
 
 
 
@@ -1537,6 +1545,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * [https://github.com/shion-app/shion](https://github.com/shion-app/shion)
 * [https://github.com/debugtheworldbot/keyStats](https://github.com/debugtheworldbot/keyStats)
 * 便签 [https://github.com/Blakeinstein/Bloop](https://github.com/Blakeinstein/Bloop)
+* [https://github.com/Achilng/floral-notepaper](https://github.com/Achilng/floral-notepaper)
 * 加强Capslock键 [https://github.com/wo52616111/capslock-plus](https://github.com/wo52616111/capslock-plus)
 * 快速查看 [https://github.com/QL-Win/QuickLook](https://github.com/QL-Win/QuickLook)
 * [https://github.com/shibayan/WinQuickLook](https://github.com/shibayan/WinQuickLook)
@@ -1579,6 +1588,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * [https://ss1.xrea.com/pyonkichi.g1.xrea.com/en/claunch.html](https://ss1.xrea.com/pyonkichi.g1.xrea.com/en/claunch.html)
     * [https://github.com/pyonky/CLaunch-Languages](https://github.com/pyonky/CLaunch-Languages)
 * 任务栏透明 [https://github.com/translucenttb/translucenttb](https://github.com/translucenttb/translucenttb)
+* 设备电量 [https://github.com/krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor)
 * 任务管理器 [https://github.com/Ray-lea/Argus](https://github.com/Ray-lea/Argus)
 * [https://github.com/dofastted/rtm](https://github.com/dofastted/rtm)
 * [https://github.com/XingLingQAQ/Velt](https://github.com/XingLingQAQ/Velt)
@@ -1656,6 +1666,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * 屏幕标注 [https://github.com/DmytroVasin/DrawPen](https://github.com/DmytroVasin/DrawPen)
 * 桌面工具箱 [https://github.com/rubickcenter/rubick](https://github.com/rubickcenter/rubick)
 * [https://github.com/Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)
+* [https://github.com/LBEILC/Pane](https://github.com/LBEILC/Pane)
 * 桌面启动器 [https://github.com/bookerliu/geekdesk](https://github.com/bookerliu/geekdesk)
 * 桌面助手 [https://github.com/aardio/imtip](https://github.com/aardio/imtip)
 * 快捷启动器 [https://github.com/oliverschwendener/ueli](https://github.com/oliverschwendener/ueli)
@@ -1678,6 +1689,7 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 * 词典应用 [https://github.com/ahpxex/Aictionary](https://github.com/ahpxex/Aictionary)
 * 自动登录 [https://github.com/JonBunator/Enterr](https://github.com/JonBunator/Enterr)
 * 白板应用 [https://github.com/kiraaziz/Neoflow](https://github.com/kiraaziz/Neoflow)
+* 运行安卓应用 [https://github.com/RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart)
 
 
 + [原创软件- - issacnew - 博客园](https://www.cnblogs.com/issacnew/collections/11668)
@@ -1691,4 +1703,5 @@ GL9QG-DNC62-6LCMG-DRQTL-QR9HD
 + [https://free4pc.org](https://free4pc.org)
 + [https://github.com/cuifengcn/TAICHI-flet](https://github.com/cuifengcn/TAICHI-flet)
 + [有哪些可以替代常用软件的开源软件？](https://www.zhihu.com/question/20161085)
++ 灵动岛 [https://github.com/MoFeng2223/BrimDeck](https://github.com/MoFeng2223/BrimDeck)
 

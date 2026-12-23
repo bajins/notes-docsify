@@ -118,7 +118,6 @@
 - 热加载 [https://github.com/livereload](https://github.com/livereload)
 - UI测试 [https://github.com/mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro)
 - 机器人验证 [https://github.com/altcha-org/altcha](https://github.com/altcha-org/altcha)
-- 开发工具集 [https://github.com/thhamiltonsmith/webdevhub](https://github.com/thhamiltonsmith/webdevhub)
 - 性能优化 [https://github.com/davidsonfellipe/awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo)
 - 网站统计 [https://github.com/arp242/goatcounter](https://github.com/arp242/goatcounter)
 - 网页存档 [https://github.com/y2z/monolith](https://github.com/y2z/monolith)

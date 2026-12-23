@@ -351,6 +351,7 @@ printf 'Package: snapd\nPin: release a=*\nPin-Priority: -10\n' | sudo tee /etc/a
 * Linux桌面 [https://github.com/BuddiesOfBudgie/budgie-desktop](https://github.com/BuddiesOfBudgie/budgie-desktop)
 * Linux桌面 [https://linuxhitchhiker.github.io/THGLG](https://linuxhitchhiker.github.io/THGLG)
 * 桌面环境 [https://desktop.kerahq.com](https://desktop.kerahq.com)
+* 影音发行版 [https://github.com/Panther92/VoidStation](https://github.com/Panther92/VoidStation)
 
 
 

@@ -191,6 +191,7 @@ powercfg /batteryreport /output "Desktop\battery-report.html"
 * 安全加固 [https://github.com/HotCakeX/Harden-Windows-Security](https://github.com/HotCakeX/Harden-Windows-Security)
 * 系统调整 [https://github.com/ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil)
 * 卸载自带应用 [https://www.thewindowsclub.com/10appsmanager-windows-10](https://www.thewindowsclub.com/10appsmanager-windows-10)
+* 禁止GDID [https://github.com/yegors/deGDID](https://github.com/yegors/deGDID)
 ```powershell
 # https://learn.microsoft.com/zh-cn/windows/client-management/mdm/policy-csp-windowsai
 $patterns=@("*WindowsWorkload*","*Microsoft.Windows.Ai.Copilot.Provider*");foreach($p in $patterns){Get-AppxProvisionedPackage -Online -EA 0|?{$_.PackageName -like $p}|%{Remove-AppxProvisionedPackage -Online -PackageName $_.PackageName -EA 0};Get-AppxPackage -AllUsers -EA 0|?{$_.Name -like $p}|%{Remove-AppxPackage -Package $_.PackageFullName -AllUsers -EA 0}}

@@ -127,11 +127,16 @@
 + 持续交付 [https://github.com/spinnaker/spinnaker](https://github.com/spinnaker/spinnaker)
 + 运维平台 [https://github.com/openspug/spug](https://github.com/openspug/spug)
 + 监控系统 [https://mp.weixin.qq.com/s/TQJITSJ70FEIQ_ZVIyD3cA](https://mp.weixin.qq.com/s/TQJITSJ70FEIQ_ZVIyD3cA)
-+ 开发工具箱 [https://github.com/jaywcjlove/devhub](https://github.com/jaywcjlove/devhub)
++ 开发工具箱 [https://github.com/jyguyomarch/awesome-productivity](https://github.com/jyguyomarch/awesome-productivity)
+    + [https://github.com/eastlakeside/awesome-productivity-cn](https://github.com/eastlakeside/awesome-productivity-cn)
++ [https://github.com/jaywcjlove/devhub](https://github.com/jaywcjlove/devhub)
 + [https://about.sourcegraph.com/blog/ex-googler-guide-dev-tools](https://about.sourcegraph.com/blog/ex-googler-guide-dev-tools)
 + [https://github.com/Mystic-Stars/FeatherKit](https://github.com/Mystic-Stars/FeatherKit)
 + [https://github.com/corentinth/it-tools](https://github.com/corentinth/it-tools)
 + [https://github.com/closeio](https://github.com/closeio)
++ [https://github.com/veler/DevToys](https://github.com/veler/DevToys)
++ [https://github.com/DevToys-app/DevToys](https://github.com/DevToys-app/DevToys)
++ [https://github.com/microsoft/PowerToys](https://github.com/microsoft/PowerToys)
 + 下载链接 [https://github.com/oprypin/nightly.link](https://github.com/oprypin/nightly.link)
 + DevOps部署 [https://zeabur.com](https://zeabur.com)
 + GitOps [https://blog.alswl.com/2023/09/gitops-and-version-management](https://blog.alswl.com/2023/09/gitops-and-version-management)
@@ -140,6 +145,7 @@
 + DevOps合规 [https://github.com/kosli-dev](https://github.com/kosli-dev)
 + CI/CD平台 [https://github.com/buildkite](https://github.com/buildkite)
 + 构建工具链 [https://sr.ht/~motiejus/bazel-zig-cc](https://sr.ht/~motiejus/bazel-zig-cc)
++ [https://github.com/Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)
 + 数据库CI/CD [https://gitee.com/mirrors/Bytebase](https://gitee.com/mirrors/Bytebase)
 + 依赖更新 [https://github.com/renovatebot](https://github.com/renovatebot)
 
@@ -515,6 +521,7 @@
 - 负载测试 [https://gatling.io](https://gatling.io)
 - 接口测试 [https://github.com/tahitimoon/lunarlink](https://github.com/tahitimoon/lunarlink)
 - GUI自动化 [https://github.com/clicknium](https://github.com/clicknium)
+- [https://github.com/MaaXYZ/MaaFramework](https://github.com/MaaXYZ/MaaFramework)
 - TCPCopy原理 [https://zhuanlan.zhihu.com/p/719289946](https://zhuanlan.zhihu.com/p/719289946)
 
 

@@ -460,4 +460,5 @@
 * 交互编程 [https://github.com/hanoglu/termic](https://github.com/hanoglu/termic)
 * GIS软件 [https://github.com/osgeo/grass](https://github.com/osgeo/grass)
 * 开源BIOS [https://github.com/pwk4m1/tinybios](https://github.com/pwk4m1/tinybios)
+* SVT-AV2 [https://github.com/AOMediaCodec/SVT-AV2](https://github.com/AOMediaCodec/SVT-AV2)
 

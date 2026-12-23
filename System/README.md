@@ -170,7 +170,9 @@
 * 树莓派 [https://github.com/raspberrypi](https://github.com/raspberrypi)
     * [https://github.com/guysoft](https://github.com/guysoft)
     * [https://github.com/thibmaek/awesome-raspberry-pi](https://github.com/thibmaek/awesome-raspberry-pi)
+    * 教程 [https://github.com/wxlscm/raspberry_tutorial](https://github.com/wxlscm/raspberry_tutorial)
 * [https://github.com/pftf](https://github.com/pftf)
+* 电视盒刷Linux [https://github.com/ophub/amlogic-s9xxx-armbian](https://github.com/ophub/amlogic-s9xxx-armbian)
 
 
 - 交换机操作系统 [https://github.com/stratum/stratum](https://github.com/stratum/stratum)

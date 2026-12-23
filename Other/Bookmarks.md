@@ -166,6 +166,7 @@
 * 身体器官 [https://anatomy-livid.vercel.app](https://anatomy-livid.vercel.app)
 * 网络设备拓扑图 [https://gpcb.net/net/](https://gpcb.net/net/)
 * 追忆似水年华 [https://github.com/QriDoki/in-search-of-lost-time-translation-project](https://github.com/QriDoki/in-search-of-lost-time-translation-project)
+* 小学语文 [https://yuwen.muduo.org](https://yuwen.muduo.org)
 
 
 
@@ -354,6 +355,7 @@
 * 落地页设计 [https://www.bmms.me/blog/landing-page](https://www.bmms.me/blog/landing-page)
 * 设计系统 [https://design.ksyun.com/font](https://design.ksyun.com/font)
 * Blender插件 [https://paveloliva.gumroad.com/l/buildify](https://paveloliva.gumroad.com/l/buildify)
+* 设计风格 [https://github.com/guanmo-ai/design-style](https://github.com/guanmo-ai/design-style)
 
 
 ## 文档
@@ -445,6 +447,7 @@
 * [https://github.com/mootdx/mootdx](https://github.com/mootdx/mootdx)
 * [https://github.com/sngyai/Sequoia-X](https://github.com/sngyai/Sequoia-X)
 * [https://github.com/rootSunc/CNEquity](https://github.com/rootSunc/CNEquity)
+* AI量化交易 [https://github.com/charliedream1/ai_quant_trade](https://github.com/charliedream1/ai_quant_trade)
 * 投资干货合集 [https://news.futunn.com/news-topics/127](https://news.futunn.com/news-topics/127)
 
 
