@@ -301,6 +301,7 @@
 - 影视数据库 [https://www.themoviedb.org](https://www.themoviedb.org)
 - 音乐解锁 [https://git.unlock-music.dev](https://git.unlock-music.dev)
 - 字幕编辑 [https://www.happyscribe.com/subtitle-tools/online-subtitle-editor/free](https://www.happyscribe.com/subtitle-tools/online-subtitle-editor/free)
+- 世界名画 [https://art.halfbvg.com](https://art.halfbvg.com)
 
 
 

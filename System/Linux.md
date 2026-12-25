@@ -130,6 +130,8 @@
 * 系统升级 [https://github.com/oamg](https://github.com/oamg)
 * eBPF安全工具 [https://github.com/gojue](https://github.com/gojue)
 * 回收站 [https://github.com/andreafrancia/trash-cli](https://github.com/andreafrancia/trash-cli)
+* 下载网站内容 [https://github.com/Skallwar/suckit](https://github.com/Skallwar/suckit)
+* GRUB主题 [https://github.com/Aleph1-9012/Sidonia](https://github.com/Aleph1-9012/Sidonia)
 
 
 

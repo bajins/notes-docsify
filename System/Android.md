@@ -502,6 +502,7 @@
 
 * [https://github.com/apkonline/apk-downloader](https://github.com/apkonline/apk-downloader)
 * [https://github.com/rehmatworks/gplaydl](https://github.com/rehmatworks/gplaydl)
+* [https://github.com/EFForg/apkeep](https://github.com/EFForg/apkeep)
 * [https://github.com/Aefyr/SAI](https://github.com/Aefyr/SAI)
 * [https://github.com/SmartPack/PackageManager](https://github.com/SmartPack/PackageManager)
 * [https://kigelapps.com/xapkinstaller](https://kigelapps.com/xapkinstaller)
@@ -522,6 +523,7 @@
 * [https://www.apk4fun.com](https://www.apk4fun.com)
 * [https://dlandroid.com](https://dlandroid.com)
 * [https://cn.apkshub.com](https://cn.apkshub.com)
+* [https://apkdl.net](https://apkdl.net)
 
 
 **破解软件下载**
@@ -736,7 +738,6 @@
 * 文件管理器 [https://www.mixplorer.com](https://www.mixplorer.com)
 * 安卓备份 [https://github.com/vr-25/tarb](https://github.com/vr-25/tarb)
 * 安卓MOD [https://modyolo.com](https://modyolo.com)
-* APK下载 [https://apkdl.net](https://apkdl.net)
 * 贴纸应用 [https://github.com/fengyiqicoder/onestickerrelease](https://github.com/fengyiqicoder/onestickerrelease)
 * 自由窗口 [https://github.com/sunshine0523/mi-freeform](https://github.com/sunshine0523/mi-freeform)
 * 手机投屏 [https://github.com/barry-ran/qtscrcpy](https://github.com/barry-ran/qtscrcpy)
@@ -890,6 +891,8 @@
 * [https://github.com/bennettpeter/leanfront](https://github.com/bennettpeter/leanfront)
 * [https://github.com/Ouonnki/OuonnkiTV](https://github.com/Ouonnki/OuonnkiTV)
 * [https://github.com/ErsatzTV/ErsatzTV](https://github.com/ErsatzTV/ErsatzTV)
+* [https://github.com/orion-lib/OrionTV](https://github.com/orion-lib/OrionTV)
+* [https://github.com/7788dev/PandaTv](https://github.com/7788dev/PandaTv)
 * 桌面 [https://github.com/pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv)
 
 

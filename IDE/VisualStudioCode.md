@@ -28,6 +28,8 @@
 * 精简配置 [https://github.com/xiaolai/mcode](https://github.com/xiaolai/mcode)
 * 在线IDE [https://github.com/gitpod-io/openvscode-server](https://github.com/gitpod-io/openvscode-server)
 * VSCode开源版 [https://github.com/vscodium/vscodium](https://github.com/vscodium/vscodium)
+* [https://github.com/vadimcn/codelldb](https://github.com/vadimcn/codelldb)
+* [https://github.com/DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc)
 
 
 

@@ -72,6 +72,7 @@
 **js运行时/js引擎/JavaScript运行时/JavaScript引擎**
 
 + [https://en.wikipedia.org/wiki/List_of_ECMAScript_engines](https://en.wikipedia.org/wiki/List_of_ECMAScript_engines)
++ [https://github.com/lucid-softworks/js-engine-benchmark](https://github.com/lucid-softworks/js-engine-benchmark)
 
 - 恶意软件分析 [https://github.com/HynekPetrak/malware-jail](https://github.com/HynekPetrak/malware-jail)
 - 物联网的超轻量级JavaScript引擎 [https://github.com/jerryscript-project/jerryscript](https://github.com/jerryscript-project/jerryscript)

@@ -72,6 +72,7 @@
 - 文本搜索和分析 [https://github.com/zombodb/zombodb](https://github.com/zombodb/zombodb)
 
 * 开发指南 [https://github.com/dongxuyang1985/postgresql_dev_guide](https://github.com/dongxuyang1985/postgresql_dev_guide)
+* [https://github.com/boringcollege/postgres-by-example](https://github.com/boringcollege/postgres-by-example)
 * [不剪发的Tony老师《SQL编程思想》作者](https://www.zhihu.com/people/dongxuyang85/posts)
 * [Postgresql库常用系统表](https://blog.csdn.net/jsbylibo/article/details/108448400)
 * [PostgreSQL upsert(插入更新)教程](https://blog.csdn.net/neweastsun/article/details/112147693)

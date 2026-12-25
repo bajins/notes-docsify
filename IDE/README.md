@@ -55,7 +55,7 @@
 * AI编程IDE [https://codeium.com](https://codeium.com)
 * 终端编辑器 [https://github.com/helix-editor](https://github.com/helix-editor)
 * 代码配色 [https://github.com/Konata9/inkstone](https://github.com/Konata9/inkstone)
-
+* 代码差异对比 [https://github.com/ihou/DiffCode](https://github.com/ihou/DiffCode)
 
 
 

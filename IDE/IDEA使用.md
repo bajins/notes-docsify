@@ -8,13 +8,14 @@
 + [https://github.com/JetBrains](https://github.com/JetBrains)
      + [https://www.jetbrains.com/products.html#type=ide](https://www.jetbrains.com/products.html#type=ide)
      + [https://www.jetbrains.com/idea/download/other.html](https://www.jetbrains.com/idea/download/other.html)
+     + ~~[https://github.com/intellij-rust/intellij-rust](https://github.com/intellij-rust/intellij-rust)~~
+     + 2019.3 汉化包 [https://github.com/pingfangx/TranslatorX](https://github.com/pingfangx/TranslatorX)
 + 简体中文专题教程 [https://github.com/judasn/IntelliJ-IDEA-Tutorial](https://github.com/judasn/IntelliJ-IDEA-Tutorial)
++ IDEA教程 [https://github.com/judasn/intellij-idea-tutorial](https://github.com/judasn/intellij-idea-tutorial)
 + 分支 [https://github.com/consulo/consulo](https://github.com/consulo/consulo)
 + [https://github.com/l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)
-+ [JetBrains 2019.3系列软件汉化包](https://github.com/pingfangx/TranslatorX)
 
 
-* IDEA教程 [https://github.com/judasn/intellij-idea-tutorial](https://github.com/judasn/intellij-idea-tutorial)
 * `bin/format.bat` 代码格式化脚本
 
 

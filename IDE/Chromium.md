@@ -121,6 +121,7 @@
 * [https://orionbrowser.com](https://orionbrowser.com)
 * Web浏览器 [https://github.com/engramhq/browser](https://github.com/engramhq/browser)
 * Web浏览器 [https://github.com/pulse-browser/browser](https://github.com/pulse-browser/browser)
+* [https://github.com/ombrine/ombrine](https://github.com/ombrine/ombrine)
 * 浏览器精简 [https://github.com/corbindavenport/just-the-browser](https://github.com/corbindavenport/just-the-browser)
 * 隐私浏览器 [https://github.com/botswin/BotBrowser](https://github.com/botswin/BotBrowser)
 * macOS浏览器 [https://github.com/nook-browser/Nook](https://github.com/nook-browser/Nook)
@@ -401,9 +402,12 @@ taskkill /f /im chromedriver.exe
 
 ## 扩展
 
-* [https://github.com/chrome-extensions](https://github.com/chrome-extensions)
-* [https://github.com/topics/crx](https://github.com/topics/crx)
-* [https://github.com/topics/chrome-extension](https://github.com/topics/chrome-extension)
++ [https://github.com/topics/browser-extension](https://github.com/topics/browser-extension)
++ [https://github.com/topics/crx](https://github.com/topics/crx)
++ [https://github.com/topics/chrome-extension](https://github.com/topics/chrome-extension)
++ [https://github.com/chrome-extensions](https://github.com/chrome-extensions)
+
+
 * 冻结暂时用不到的标签页 [https://github.com/deanoemcke/thegreatsuspender](https://github.com/deanoemcke/thegreatsuspender)
 * 防止通过 URL 跟踪用户 [https://github.com/ClearURLs](https://github.com/ClearURLs)
 * [Marmoset-创建漂亮的代码图片](https://chrome.google.com/webstore/detail/marmoset/npkfpddkpefnmkflhhligbkofhnafieb)
@@ -509,10 +513,16 @@ taskkill /f /im chromedriver.exe
 
 ### 翻译
 
++ [https://github.com/topics/translator-app](https://github.com/topics/translator-app)
++ [https://github.com/topics/translator](https://github.com/topics/translator)
++ [https://github.com/topics/translation](https://github.com/topics/translation)
+
+
 * [https://github.com/Cookee24/PairTranslate](https://github.com/Cookee24/PairTranslate)
-* [https://github.com/Bistutu/FluentRead](https://github.com/Bistutu/FluentRead)
+* [https://github.com/FluentRead/FluentRead](https://github.com/FluentRead/FluentRead)
 * [https://github.com/AnYi-0/Translator](https://github.com/AnYi-0/Translator)
 * [https://github.com/immersive-translate/immersive-translate](https://github.com/immersive-translate/immersive-translate)
+* [https://github.com/chunibyocola/sc-translator-crx](https://github.com/chunibyocola/sc-translator-crx)
 * [https://github.com/OwO-Network/DeepLX](https://github.com/OwO-Network/DeepLX)
 * [https://github.com/fishjar/kiss-translator](https://github.com/fishjar/kiss-translator)
 * [https://github.com/marmot-z/baicizhan-helper](https://github.com/marmot-z/baicizhan-helper)

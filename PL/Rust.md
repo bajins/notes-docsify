@@ -11,7 +11,6 @@
 + [https://github.com/zzy/awesome-rust-zh-cn](https://github.com/zzy/awesome-rust-zh-cn)
 + [https://github.com/rust-lang](https://github.com/rust-lang)
     + [http://www.rust-lang.org](http://www.rust-lang.org)
-    + [https://github.com/kaisery/trpl-zh-cn](https://github.com/kaisery/trpl-zh-cn)
     + [http://doc.rust-lang.org](http://doc.rust-lang.org)
     + [https://docs.rs](https://docs.rs)
     + [https://rustup.rs](https://rustup.rs)
@@ -25,7 +24,6 @@
     + [https://github.com/ansuz/RIIR](https://github.com/ansuz/RIIR)
         + [https://github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)
     + [https://github.com/TaKO8Ki/awesome-alternatives-in-rust](https://github.com/TaKO8Ki/awesome-alternatives-in-rust)
-    + [https://github.com/huacnlee/cargo](https://github.com/huacnlee/cargo)
     + [https://github.com/google/anneal](https://github.com/google/anneal)
 + [https://github.com/rust-lang-cn](https://github.com/rust-lang-cn)
 + [https://github.com/rust-lang-nursery](https://github.com/rust-lang-nursery)
@@ -40,7 +38,7 @@
 + [https://github.com/jondot/rust-how-do-i-start](https://github.com/jondot/rust-how-do-i-start)
 + [https://github.com/fung-hwang/CS110L-2020spr](https://github.com/fung-hwang/CS110L-2020spr)
 + [https://github.com/roc-lang/roc](https://github.com/roc-lang/roc)
-+ [https://github.com/cargo-bins/cargo-binstall](https://github.com/cargo-bins/cargo-binstall)
++ [https://github.com/airr-lang/airr](https://github.com/airr-lang/airr)
 
 
 
@@ -56,9 +54,11 @@
 * [https://github.com/phil-opp/blog_os](https://github.com/phil-opp/blog_os)
 * [https://learnku.com/rust/docs](https://learnku.com/rust/docs)
 * [https://github.com/nnethercote/perf-book](https://github.com/nnethercote/perf-book)
-* [Rust - 花落花开](http://www.hualuohuakai.net/tags/Rust)
+* [https://github.com/kaisery/trpl-zh-cn](https://github.com/kaisery/trpl-zh-cn)
+* [https://rusttutorial.org](https://rusttutorial.org)
 * [http://www.telihai.com](http://www.telihai.com)
 * [https://budshome.com](https://budshome.com)
+* [https://github.com/InkSha/rust-tutorial](https://github.com/InkSha/rust-tutorial)
 * [https://github.com/QMHTMY/RustBook](https://github.com/QMHTMY/RustBook)
 * [https://github.com/esp-rs](https://github.com/esp-rs)
     * [https://github.com/Narukara/rust-on-esp-book-zh-cn](https://github.com/Narukara/rust-on-esp-book-zh-cn)
@@ -66,7 +66,6 @@
     * [http://xuesong.pydevops.com](http://xuesong.pydevops.com)
 * [https://github.com/Dhghomon/easy_rust](https://github.com/Dhghomon/easy_rust)
 * 练习 [https://github.com/sunface/rust-by-practice](https://github.com/sunface/rust-by-practice)
-* [https://github.com/InkSha/rust-tutorial](https://github.com/InkSha/rust-tutorial)
 * 异步线程比较 [https://github.com/jimblandy/context-switch](https://github.com/jimblandy/context-switch)
 * [program - 分类 - kirito's blog](https://kirito41dd.github.io/categories/program)
 * [归档 | Jackeyzhe](https://jackeyzhe.github.io/archives)
@@ -160,11 +159,8 @@
 * Rust生态调研 [https://zhuanlan.zhihu.com/p/458046979](https://zhuanlan.zhihu.com/p/458046979)
 
 
-- IDE [https://github.com/intellij-rust](https://github.com/intellij-rust)
-- [https://github.com/vadimcn/codelldb](https://github.com/vadimcn/codelldb)
 - [Rust 如何实现单例模式？](https://www.zhihu.com/question/391694703)
 - [异步 HTTP](https://blog.yoshuawuyts.com/async-http)
-- 桌面程序参考 [https://github.com/jwenjian/coverfun](https://github.com/jwenjian/coverfun)
 - 后台管理 [https://github.com/chelunfu/qiluo_admin](https://github.com/chelunfu/qiluo_admin)
 
 
@@ -181,27 +177,6 @@
 | `HRESULT`      | `Result<(), Error>` | ❌        | `.ok()?`       |
 | `Option<T>`    | `Option<T>`         | ✅        | 直接 `?`         |
 | `Result<T, E>` | `Option<T>`         | ❌        | `.ok()?`       |
-
-
-
-**不显示控制台窗口**
-
-- https://rust-lang.github.io/rfcs/1665-windows-subsystem.html
-- https://learn.microsoft.com/zh-cn/cpp/build/reference/subsystem-specify-subsystem
-- https://stackoverflow.com/questions/74847732/can-you-make-a-windows-desktop-app-in-rust-and-winapi
-- https://stackoverflow.com/questions/29763647/how-to-make-a-program-that-does-not-display-the-console-window
-
-
-```bash
-cargo tree --edges=features --package= --invert
-# MSVC
-cargo rustc --release -- -Clink-args="/SUBSYSTEM:WINDOWS /ENTRY:mainCRTStartup"
-# GCC
-cargo rustc --release -- -Clink-args="-Wl,--subsystem,windows"
-```
-
-
-> `rustup default stable-x86_64-pc-windows-gnu` 使gnu（依赖于GNU/MinGW-w64）成为默认工具链
 
 
 
@@ -307,6 +282,74 @@ git-fetch-with-cli=true
 [http]
 check-revoke = false
 ```
+
+
+
+## Cargo
+
++ [https://github.com/rust-lang/cargo/wiki/Third-party-cargo-subcommands](https://github.com/rust-lang/cargo/wiki/Third-party-cargo-subcommands)
+
+
+- 编译 [https://github.com/cross-rs/cross](https://github.com/cross-rs/cross)
+- [https://github.com/johnthagen/min-sized-rust](https://github.com/johnthagen/min-sized-rust)
+- [https://github.com/Kobzol/cargo-wizard](https://github.com/Kobzol/cargo-wizard)
+- [https://github.com/RazrFalcon/cargo-bloat](https://github.com/RazrFalcon/cargo-bloat)
+- [https://github.com/rustsec/rustsec](https://github.com/rustsec/rustsec)
+- [https://github.com/gnzlbg/cargo-asm](https://github.com/gnzlbg/cargo-asm)
+- [https://github.com/0xtlt/forge](https://github.com/0xtlt/forge)
+- [https://github.com/huacnlee/cargo](https://github.com/huacnlee/cargo)
+- [https://github.com/cargo-bins/cargo-binstall](https://github.com/cargo-bins/cargo-binstall)
+- [https://github.com/WhizzleWhizzle/whizzler](https://github.com/WhizzleWhizzle/whizzler)
+- 管理缓存 [https://github.com/matthiaskrgr/cargo-cache](https://github.com/matthiaskrgr/cargo-cache)
+- [https://github.com/ranger-ross/cargo-storage](https://github.com/ranger-ross/cargo-storage)
+- ~~[https://github.com/holmgr/cargo-sweep](https://github.com/holmgr/cargo-sweep)~~
+- [https://github.com/dnlmlr/cargo-clean-all](https://github.com/dnlmlr/cargo-clean-all)
+- [https://github.com/iddm/cargo-cook](https://github.com/iddm/cargo-cook)
+- [https://github.com/Manishearth/rust-clippy](https://github.com/Manishearth/rust-clippy)
+- [https://github.com/janlikar/cargo-clone](https://github.com/janlikar/cargo-clone)
+- [https://github.com/XAMPPRocky/tokei](https://github.com/XAMPPRocky/tokei)
+- [https://github.com/xd009642/tarpaulin](https://github.com/xd009642/tarpaulin)
+- [https://github.com/tbrand/cargo-tomlfmt](https://github.com/tbrand/cargo-tomlfmt)
+- [https://github.com/watchexec/cargo-watch](https://github.com/watchexec/cargo-watch)
+- [https://github.com/crate-ci/cargo-release](https://github.com/crate-ci/cargo-release)
+- [https://github.com/nabijaczleweli/cargo-update](https://github.com/nabijaczleweli/cargo-update)
+- [https://github.com/deadlinks/cargo-deadlinks](https://github.com/deadlinks/cargo-deadlinks)
+- [https://github.com/kbknapp/cargo-outdated](https://github.com/kbknapp/cargo-outdated)
+- [https://github.com/killercup/cargo-edit](https://github.com/killercup/cargo-edit)
+- [https://github.com/svenstaro/cargo-profiler](https://github.com/svenstaro/cargo-profiler)
+- [https://github.com/pwoolcoc/cargo-do](https://github.com/pwoolcoc/cargo-do)
+- [https://github.com/kornelski/cargo-deb](https://github.com/kornelski/cargo-deb)
+- [https://github.com/dtolnay/cargo-expand](https://github.com/dtolnay/cargo-expand)
+- [https://gitlab.com/imp/cargo-info](https://gitlab.com/imp/cargo-info)
+- [https://github.com/onur/cargo-license](https://github.com/onur/cargo-license)
+- [https://github.com/TimNN/cargo-lipo](https://github.com/TimNN/cargo-lipo)
+- [https://github.com/sagiegurari/cargo-make](https://github.com/sagiegurari/cargo-make)
+- [https://github.com/regexident/cargo-modules](https://github.com/regexident/cargo-modules)
+- [https://github.com/kstep/cargo-pkgbuild](https://github.com/kstep/cargo-pkgbuild)
+- [https://pagure.io/fedora-rust/rust2rpm](https://pagure.io/fedora-rust/rust2rpm)
+- [https://github.com/cat-in-136/cargo-generate-rpm](https://github.com/cat-in-136/cargo-generate-rpm)
+- [https://github.com/meta-rust/cargo-bitbake](https://github.com/meta-rust/cargo-bitbake)
+- 基准测试 [https://github.com/BurntSushi/cargo-benchcmp](https://github.com/BurntSushi/cargo-benchcmp)
+
+
+**不显示控制台窗口**
+
+- https://rust-lang.github.io/rfcs/1665-windows-subsystem.html
+- https://learn.microsoft.com/zh-cn/cpp/build/reference/subsystem-specify-subsystem
+- https://stackoverflow.com/questions/74847732/can-you-make-a-windows-desktop-app-in-rust-and-winapi
+- https://stackoverflow.com/questions/29763647/how-to-make-a-program-that-does-not-display-the-console-window
+
+
+```bash
+cargo tree --edges=features --package= --invert
+# MSVC
+cargo rustc --release -- -Clink-args="/SUBSYSTEM:WINDOWS /ENTRY:mainCRTStartup"
+# GCC
+cargo rustc --release -- -Clink-args="-Wl,--subsystem,windows"
+```
+
+
+> `rustup default stable-x86_64-pc-windows-gnu` 使gnu（依赖于GNU/MinGW-w64）成为默认工具链
 
 
 
@@ -682,8 +725,9 @@ check-revoke = false
 - 图表 [https://github.com/vicanso/charts-rs](https://github.com/vicanso/charts-rs)
 - 同步原语 [https://github.com/amanieu/parking_lot](https://github.com/amanieu/parking_lot)
 - 上下文泛型 [https://github.com/contextgeneric/cgp](https://github.com/contextgeneric/cgp)
-- 编译器 [https://github.com/0xtlt/forge](https://github.com/0xtlt/forge)
 - 网络管理 [https://github.com/zibebe/networkmanager-rs](https://github.com/zibebe/networkmanager-rs)
+- 多行文本 [https://github.com/pop-os/cosmic-text](https://github.com/pop-os/cosmic-text)
+- 字体 [https://github.com/razrfalcon/fontdb](https://github.com/razrfalcon/fontdb)
 
 
 * [https://github.com/rusthub-org](https://github.com/rusthub-org)
@@ -755,52 +799,9 @@ check-revoke = false
 * [https://github.com/Yinet-project](https://github.com/Yinet-project)
 * 匿名 [https://github.com/darkrenaissance/darkfi](https://github.com/darkrenaissance/darkfi)
 * [https://github.com/blechschmidt/tun2proxy](https://github.com/blechschmidt/tun2proxy)
-* 下载apk工具 [https://github.com/EFForg/apkeep](https://github.com/EFForg/apkeep)
-* 下载网站内容 [https://github.com/Skallwar/suckit](https://github.com/Skallwar/suckit)
 * Warp和Yew写博客 [https://github.com/songday/blog-rs](https://github.com/songday/blog-rs)
     * [使用 Rust 构建个人博客（1） - Warp 后端框架](https://zhuanlan.zhihu.com/p/263425256)
     * [使用 Rust 构建个人博客（2） - Yew 前端框架](https://zhuanlan.zhihu.com/p/297920205)
 * Spotify客户端 [https://github.com/jpochyla/psst](https://github.com/jpochyla/psst)
     * [https://github.com/spicetify/cli](https://github.com/spicetify/cli)
 * 物流管理系统 [https://github.com/msupply-foundation/open-msupply](https://github.com/msupply-foundation/open-msupply)
-
-
-
-**Cargo子命令**
-
-+ [https://github.com/rust-lang/cargo/wiki/Third-party-cargo-subcommands](https://github.com/rust-lang/cargo/wiki/Third-party-cargo-subcommands)
-
-
-- 编译 [https://github.com/cross-rs/cross](https://github.com/cross-rs/cross)
-- [https://github.com/johnthagen/min-sized-rust](https://github.com/johnthagen/min-sized-rust)
-- [https://github.com/Kobzol/cargo-wizard](https://github.com/Kobzol/cargo-wizard)
-- [https://github.com/RazrFalcon/cargo-bloat](https://github.com/RazrFalcon/cargo-bloat)
-- [https://github.com/rustsec/rustsec](https://github.com/rustsec/rustsec)
-- [https://github.com/gnzlbg/cargo-asm](https://github.com/gnzlbg/cargo-asm)
-- [https://github.com/matthiaskrgr/cargo-cache](https://github.com/matthiaskrgr/cargo-cache)
-- [https://github.com/iddm/cargo-cook](https://github.com/iddm/cargo-cook)
-- [https://github.com/Manishearth/rust-clippy](https://github.com/Manishearth/rust-clippy)
-- [https://github.com/janlikar/cargo-clone](https://github.com/janlikar/cargo-clone)
-- [https://github.com/XAMPPRocky/tokei](https://github.com/XAMPPRocky/tokei)
-- [https://github.com/xd009642/tarpaulin](https://github.com/xd009642/tarpaulin)
-- [https://github.com/tbrand/cargo-tomlfmt](https://github.com/tbrand/cargo-tomlfmt)
-- [https://github.com/watchexec/cargo-watch](https://github.com/watchexec/cargo-watch)
-- [https://github.com/crate-ci/cargo-release](https://github.com/crate-ci/cargo-release)
-- [https://github.com/nabijaczleweli/cargo-update](https://github.com/nabijaczleweli/cargo-update)
-- [https://github.com/deadlinks/cargo-deadlinks](https://github.com/deadlinks/cargo-deadlinks)
-- [https://github.com/kbknapp/cargo-outdated](https://github.com/kbknapp/cargo-outdated)
-- [https://github.com/killercup/cargo-edit](https://github.com/killercup/cargo-edit)
-- [https://github.com/svenstaro/cargo-profiler](https://github.com/svenstaro/cargo-profiler)
-- [https://github.com/pwoolcoc/cargo-do](https://github.com/pwoolcoc/cargo-do)
-- [https://github.com/kornelski/cargo-deb](https://github.com/kornelski/cargo-deb)
-- [https://github.com/dtolnay/cargo-expand](https://github.com/dtolnay/cargo-expand)
-- [https://gitlab.com/imp/cargo-info](https://gitlab.com/imp/cargo-info)
-- [https://github.com/onur/cargo-license](https://github.com/onur/cargo-license)
-- [https://github.com/TimNN/cargo-lipo](https://github.com/TimNN/cargo-lipo)
-- [https://github.com/sagiegurari/cargo-make](https://github.com/sagiegurari/cargo-make)
-- [https://github.com/regexident/cargo-modules](https://github.com/regexident/cargo-modules)
-- [https://github.com/kstep/cargo-pkgbuild](https://github.com/kstep/cargo-pkgbuild)
-- [https://pagure.io/fedora-rust/rust2rpm](https://pagure.io/fedora-rust/rust2rpm)
-- [https://github.com/cat-in-136/cargo-generate-rpm](https://github.com/cat-in-136/cargo-generate-rpm)
-- [https://github.com/meta-rust/cargo-bitbake](https://github.com/meta-rust/cargo-bitbake)
-- 基准测试 [https://github.com/BurntSushi/cargo-benchcmp](https://github.com/BurntSushi/cargo-benchcmp)
